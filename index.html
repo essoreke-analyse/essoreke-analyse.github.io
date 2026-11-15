@@ -255,6 +255,18 @@ dialog::backdrop{background:rgba(8,10,18,.6);backdrop-filter:blur(3px)}
 .insight .take{padding:14px 18px;border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 12px 12px 0;font-size:.98rem}
 .insight .take b{display:block;font:500 .72rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
 
+/* harmonisation des études de cas */
+.card .metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card .metrics .metric{flex-direction:column;align-items:flex-start;gap:4px}
+@media (max-width:520px){.card .metrics{grid-template-columns:1fr}}
+.card .data-note{font-size:.8rem;color:var(--muted);font-style:italic;border-left:2px solid var(--line);padding-left:10px}
+.prob h4,.caveats h4,.tech h4{font:500 .75rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.prob .q{margin:0}
+.caveats{padding:16px 20px;border-left:3px solid var(--warn);background:color-mix(in srgb,var(--warn) 9%,var(--surface));border-radius:0 12px 12px 0}
+.caveats h4{color:var(--warn)}
+.caveats ul{margin:0;padding-left:1.1rem;display:grid;gap:6px;font-size:.93rem}
+.tech .chips{gap:6px}
+
 /* skills */
 .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .skill{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;min-width:0}
@@ -355,17 +367,17 @@ footer{padding-block:36px;color:var(--muted);font-size:.85rem;display:flex;justi
 
 <div class="kpis" aria-label="Chiffres clés">
  <div class="kpi-track">
+  <div><b><span class="cnt" data-to="678007">678 007</span></b><p><strong>contrats d'assurance auto analysés</strong> pour construire une grille de prime pure, validée sur un échantillon test indépendant.</p></div>
+  <div><b><span class="cnt" data-to="436000">436 000</span> $</b><p><strong>de marge perdue en trois ans</strong> par les promotions « prix seul » en grande distribution, avec une marge supposée de 35 %.</p></div>
   <div><b><span class="cnt" data-to="9">9</span> zones</b><p><strong>classées par niveau de besoin social</strong> pour orienter les actions du Secours Catholique d'Eure-et-Loir, avec un classement testé sous 5 hypothèses.</p></div>
-  <div><b><span class="cnt" data-to="12">12</span> %</b><p><strong>des clients à contacter</strong> pour une campagne de rétention rentable (+13 054 de gain net), contre −12 966 en contactant tout le monde.</p></div>
-  <div><b><span class="cnt" data-to="678007">678 007</span></b><p><strong>contrats auto analysés</strong> pour construire un tarif testé sur des contrats jamais vus : il couvre les sinistres à 1,6 % près.</p></div>
-  <div><b><span class="cnt" data-to="95">95</span> %</b><p><strong>des fraudes à la carte arrêtées</strong> avec une douzaine d'alertes par jour : coût de la fraude ramené de 1,13 M$ à environ 45 000 $.</p></div>
-  <div><b><span class="cnt" data-to="436000">436 000</span> $</b><p><strong>de marge perdue en trois ans</strong> par les promotions « prix seul » en grande distribution, mesurés sur 156 semaines de ventes.</p></div>
+  <div><b><span class="cnt" data-to="95">95</span> %</b><p><strong>des fraudes détectées</strong> sur six mois de test avec le seuil d'alerte retenu, sur des transactions simulées.</p></div>
+  <div><b><span class="cnt" data-to="12">12</span> %</b><p><strong>des clients à contacter</strong> pour une campagne de rétention au gain estimé positif, sous hypothèses de coût et de succès de l'offre.</p></div>
   <div><b><span class="cnt" data-to="6">6</span> mois</b><p><strong>de prévision des ventes</strong> chez <span style="white-space:nowrap">M-extend</span>, de la maintenance de l'algorithme à son exécution automatisée.</p></div>
+  <div aria-hidden="true"><b><span class="cnt" data-to="678007">678 007</span></b><p><strong>contrats d'assurance auto analysés</strong> pour construire une grille de prime pure, validée sur un échantillon test indépendant.</p></div>
+  <div aria-hidden="true"><b><span class="cnt" data-to="436000">436 000</span> $</b><p><strong>de marge perdue en trois ans</strong> par les promotions « prix seul » en grande distribution, avec une marge supposée de 35 %.</p></div>
   <div aria-hidden="true"><b><span class="cnt" data-to="9">9</span> zones</b><p><strong>classées par niveau de besoin social</strong> pour orienter les actions du Secours Catholique d'Eure-et-Loir, avec un classement testé sous 5 hypothèses.</p></div>
-  <div aria-hidden="true"><b><span class="cnt" data-to="12">12</span> %</b><p><strong>des clients à contacter</strong> pour une campagne de rétention rentable (+13 054 de gain net), contre −12 966 en contactant tout le monde.</p></div>
-  <div aria-hidden="true"><b><span class="cnt" data-to="678007">678 007</span></b><p><strong>contrats auto analysés</strong> pour construire un tarif testé sur des contrats jamais vus : il couvre les sinistres à 1,6 % près.</p></div>
-  <div aria-hidden="true"><b><span class="cnt" data-to="95">95</span> %</b><p><strong>des fraudes à la carte arrêtées</strong> avec une douzaine d'alertes par jour : coût de la fraude ramené de 1,13 M$ à environ 45 000 $.</p></div>
-  <div aria-hidden="true"><b><span class="cnt" data-to="436000">436 000</span> $</b><p><strong>de marge perdue en trois ans</strong> par les promotions « prix seul » en grande distribution, mesurés sur 156 semaines de ventes.</p></div>
+  <div aria-hidden="true"><b><span class="cnt" data-to="95">95</span> %</b><p><strong>des fraudes détectées</strong> sur six mois de test avec le seuil d'alerte retenu, sur des transactions simulées.</p></div>
+  <div aria-hidden="true"><b><span class="cnt" data-to="12">12</span> %</b><p><strong>des clients à contacter</strong> pour une campagne de rétention au gain estimé positif, sous hypothèses de coût et de succès de l'offre.</p></div>
   <div aria-hidden="true"><b><span class="cnt" data-to="6">6</span> mois</b><p><strong>de prévision des ventes</strong> chez <span style="white-space:nowrap">M-extend</span>, de la maintenance de l'algorithme à son exécution automatisée.</p></div>
  </div>
 </div>
@@ -400,50 +412,16 @@ footer{padding-block:36px;color:var(--muted);font-size:.85rem;display:flex;justi
     <button type="button" data-f="retail" aria-pressed="false">Pricing & retail</button>
   </div>
   <div class="grid">
-    <article class="card wide reveal" data-cat="ml bi">
-      <a class="cover illus-cover" href="#" data-open="d-fraud">
-        <svg class="illus" viewBox="0 0 520 330" role="img" aria-label="Illustration d'une carte bancaire, d'un terminal de paiement et d'une alerte de fraude">
-          <rect x="0" y="0" width="520" height="330" style="fill:var(--il-bg)"/>
-          <!-- terminal de paiement -->
-          <rect x="292" y="70" width="150" height="230" rx="18" style="fill:var(--il-unit)"/>
-          <rect x="308" y="88" width="118" height="62" rx="8" style="fill:var(--il-accent)"/>
-          <text x="367" y="114" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-weight="600" font-size="12" style="fill:var(--il-on-accent)">PAIEMENT</text>
-          <text x="367" y="136" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="19" style="fill:var(--il-on-accent)">1 062 $</text>
-          <g style="fill:var(--il-b)">
-            <rect x="314" y="168" width="30" height="22" rx="5"/><rect x="352" y="168" width="30" height="22" rx="5"/><rect x="390" y="168" width="30" height="22" rx="5"/>
-            <rect x="314" y="198" width="30" height="22" rx="5"/><rect x="352" y="198" width="30" height="22" rx="5"/><rect x="390" y="198" width="30" height="22" rx="5"/>
-            <rect x="314" y="228" width="30" height="22" rx="5"/><rect x="352" y="228" width="30" height="22" rx="5"/><rect x="390" y="228" width="30" height="22" rx="5"/>
-          </g>
-          <rect x="330" y="264" width="74" height="10" rx="5" style="fill:var(--il-board)"/>
-          <!-- carte bancaire -->
-          <g transform="rotate(-10 170 200)">
-            <rect x="48" y="132" width="250" height="156" rx="16" style="fill:var(--il-c)"/>
-            <rect x="48" y="158" width="250" height="26" style="fill:var(--il-accent-2)" fill-opacity=".55"/>
-            <rect x="70" y="200" width="40" height="30" rx="5" style="fill:var(--il-tag)" fill-opacity=".9"/>
-            <path d="M70 215 H110 M90 200 V230" style="stroke:var(--il-tag-ink)" stroke-opacity=".35" stroke-width="1.5"/>
-            <text x="70" y="262" font-family="IBM Plex Mono, monospace" font-weight="600" font-size="14" letter-spacing="1" style="fill:var(--il-on-card)">•••• •••• •••• 4821</text>
-          </g>
-          <!-- alerte -->
-          <g>
-            <circle cx="452" cy="66" r="40" style="fill:var(--il-tag)"/>
-            <path d="M452 42 L476 84 H428 Z" style="fill:none;stroke:var(--il-tag-ink)" stroke-width="4" stroke-linejoin="round"/>
-            <path d="M452 56 V70" style="stroke:var(--il-tag-ink)" stroke-width="4" stroke-linecap="round"/>
-            <circle cx="452" cy="77" r="2.6" style="fill:var(--il-tag-ink)"/>
-          </g>
-          <!-- score -->
-          <rect x="40" y="40" width="176" height="58" rx="12" style="fill:var(--il-unit)"/>
-          <text x="58" y="64" font-family="IBM Plex Mono, monospace" font-weight="600" font-size="12" letter-spacing="1" style="fill:var(--il-board-ink)">SCORE DE FRAUDE</text>
-          <rect x="58" y="76" width="140" height="8" rx="4" style="fill:var(--il-d)"/>
-          <rect x="58" y="76" width="132" height="8" rx="4" style="fill:var(--il-tag)"/>
-        </svg>
-      </a>
+    <article class="card wide reveal" data-cat="bi">
+      <a class="cover" href="#" data-open="d-assurance"><img src="assets/img/ins-dashboard.png" alt="Tableau de bord Power BI de la sinistralité automobile" loading="lazy"></a>
       <div class="body">
-        <div class="meta"><span class="label">Projet personnel · nouveau</span><span class="label">Python · SQL · Spark</span></div>
-        <h3>Fraude à la carte bancaire : détecter, décider, expliquer, surveiller</h3>
-        <p>1,85 million de paiements par carte : contrôle de la qualité des données, indicateurs de comportement en SQL et Spark, sept modèles comparés, seuil d'alerte fixé selon les coûts, explication de chaque alerte, suivi dans le temps et tableau de bord Power BI pour les analystes.</p>
-        <div class="metric"><b>95 %</b><span>des fraudes arrêtées avec une douzaine d'alertes par jour : le coût de la fraude passe de 1,13 M$ à environ 45 000 $ sur six mois</span></div>
-        <div class="tags"><span class="tag">SQL DuckDB</span><span class="tag">PySpark</span><span class="tag">LightGBM</span><span class="tag">SHAP</span><span class="tag">Suivi PSI</span><span class="tag">Power BI</span><span class="tag">pytest</span></div>
-        <div class="actions"><button class="btn primary" type="button" data-open="d-fraud">Lire l'étude de cas</button><a class="btn" href="https://github.com/essoreke-analyse/card-fraud-detection" target="_blank" rel="noopener">Code GitHub</a></div>
+        <div class="meta"><span class="label">Projet personnel</span><span class="label">Power BI · Python</span></div>
+        <h3>Sinistralité automobile et tarification actuarielle</h3>
+        <p>Analyse de 678 007 contrats d'assurance automobile : préparation des données, mesure de la fréquence et du coût des sinistres, traitement des valeurs extrêmes et identification des facteurs de risque. Modélisation actuarielle par GLM Poisson et Gamma, construction d'une grille de prime pure et validation sur un échantillon indépendant.</p>
+        <div class="metrics"><div class="metric"><b>225 %</b><span>indice de prime pure écrêté des 18–25 ans (100 % = moyenne du portefeuille)</span></div><div class="metric"><b>1,6 %</b><span>écart agrégé entre primes pures prédites et coûts observés sur l'échantillon test</span></div></div>
+        <p class="data-note">Données freMTPL2 publiques — exercice de modélisation actuarielle, prime pure et non tarif commercial.</p>
+        <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">GLM Poisson & Gamma</span><span class="tag">Écrêtement</span><span class="tag">Prime pure</span></div>
+        <div class="actions"><button class="btn primary" type="button" data-open="d-assurance">Lire l'étude de cas</button><a class="btn" href="https://github.com/essoreke-analyse/powerbi-insurance-profitability-analysis" target="_blank" rel="noopener">Code GitHub</a></div>
       </div>
     </article>
     <article class="card wide reveal" data-cat="retail ml">
@@ -481,48 +459,84 @@ footer{padding-block:36px;color:var(--muted);font-size:.85rem;display:flex;justi
       <div class="body">
         <div class="meta"><span class="label">Projet personnel</span><span class="label">Python · SQL</span></div>
         <h3>Promotions et prix en grande distribution : ce qui est rentable</h3>
-        <p>156 semaines de ventes de 55 produits dans 77 magasins : élasticités-prix, volume additionnel et ROI de chaque promotion, prévision hebdomadaire, application en ligne avec simulateur et assistant IA.</p>
-        <div class="metric"><b>436 000 $</b><span>de marge brute perdue en trois ans par les promotions « prix seul », qui financent surtout des ventes qui auraient eu lieu de toute façon</span></div>
-        <div class="tags"><span class="tag">SQL DuckDB</span><span class="tag">Économétrie</span><span class="tag">Élasticités</span><span class="tag">Uplift & ROI</span><span class="tag">LightGBM</span><span class="tag">Streamlit</span><span class="tag">Assistant LLM</span><span class="tag">GitHub Actions</span></div>
+        <p>Analyse commerciale de 156 semaines de ventes de 55 produits dans 77 magasins : élasticités-prix, effet réellement incrémental et ROI de chaque type de promotion, prévision hebdomadaire et application d'aide à la décision avec simulateur.</p>
+        <div class="metric"><b>436 000 $</b><span>de marge brute perdue en trois ans par les promotions « prix seul », avec une marge supposée de 35 %</span></div>
+        <p class="data-note">Données publiques dunnhumby (2009–2012) : 4 catégories, 77 magasins américains.</p>
+        <div class="tags"><span class="tag">SQL DuckDB</span><span class="tag">Économétrie</span><span class="tag">Élasticités</span><span class="tag">Uplift & ROI</span><span class="tag">LightGBM</span><span class="tag">Streamlit</span><span class="tag">Assistant LLM</span></div>
         <div class="actions"><button class="btn primary" type="button" data-open="d-promo">Lire l'étude de cas</button><a class="btn" href="https://promo-pricing-analytics.streamlit.app" target="_blank" rel="noopener">Application en ligne</a><a class="btn" href="https://github.com/essoreke-analyse/promo-pricing-analytics" target="_blank" rel="noopener">Code GitHub</a></div>
       </div>
     </article>
     <article class="card reveal" data-cat="stat">
       <a class="cover" href="#" data-open="d-secours"><img src="assets/img/sc-composition.png" alt="Graphique : composition du score de besoin social par zone" loading="lazy"></a>
       <div class="body">
-        <div class="meta"><span class="label">Bénévolat · 2026</span><span class="label">R · Quarto</span></div>
+        <div class="meta"><span class="label">Bénévolat · 2026</span><span class="label">R · Python · Quarto</span></div>
         <h3>Diagnostic territorial des besoins sociaux</h3>
-        <p>Secours Catholique d'Eure-et-Loir : score composite pour classer neuf zones et repérer où concentrer les actions.</p>
-        <div class="metric"><b>43 %</b><span>de pauvreté aux Clos (Chartres), contre 13,3 % dans le département</span></div>
-        <div class="tags"><span class="tag">INSEE</span><span class="tag">CAF</span><span class="tag">ggplot2</span><span class="tag">Score composite</span><span class="tag">Robustesse</span></div>
+        <p>Secours Catholique d'Eure-et-Loir : identifier et prioriser les territoires les plus vulnérables, à partir de sources statistiques publiques et d'un score multicritère sur neuf zones.</p>
+        <div class="metric"><b>43 %</b><span>de pauvreté au quartier des Clos à Chartres (2021), contre 13,3 % dans le département (2023)</span></div>
+        <p class="data-note">Score relatif : il compare les neuf zones entre elles, il ne mesure pas la pauvreté dans l'absolu.</p>
+        <div class="tags"><span class="tag">INSEE</span><span class="tag">CAF</span><span class="tag">Scoring multicritère</span><span class="tag">R Quarto</span><span class="tag">Robustesse</span></div>
         <div class="actions"><button class="btn primary" type="button" data-open="d-secours">Lire l'étude de cas</button></div>
       </div>
     </article>
-
+    <article class="card reveal" data-cat="ml bi">
+      <a class="cover illus-cover" href="#" data-open="d-fraud">
+        <svg class="illus" viewBox="0 0 520 330" role="img" aria-label="Illustration d'une carte bancaire, d'un terminal de paiement et d'une alerte de fraude">
+          <rect x="0" y="0" width="520" height="330" style="fill:var(--il-bg)"/>
+          <!-- terminal de paiement -->
+          <rect x="292" y="70" width="150" height="230" rx="18" style="fill:var(--il-unit)"/>
+          <rect x="308" y="88" width="118" height="62" rx="8" style="fill:var(--il-accent)"/>
+          <text x="367" y="114" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-weight="600" font-size="12" style="fill:var(--il-on-accent)">PAIEMENT</text>
+          <text x="367" y="136" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="19" style="fill:var(--il-on-accent)">1 062 $</text>
+          <g style="fill:var(--il-b)">
+            <rect x="314" y="168" width="30" height="22" rx="5"/><rect x="352" y="168" width="30" height="22" rx="5"/><rect x="390" y="168" width="30" height="22" rx="5"/>
+            <rect x="314" y="198" width="30" height="22" rx="5"/><rect x="352" y="198" width="30" height="22" rx="5"/><rect x="390" y="198" width="30" height="22" rx="5"/>
+            <rect x="314" y="228" width="30" height="22" rx="5"/><rect x="352" y="228" width="30" height="22" rx="5"/><rect x="390" y="228" width="30" height="22" rx="5"/>
+          </g>
+          <rect x="330" y="264" width="74" height="10" rx="5" style="fill:var(--il-board)"/>
+          <!-- carte bancaire -->
+          <g transform="rotate(-10 170 200)">
+            <rect x="48" y="132" width="250" height="156" rx="16" style="fill:var(--il-c)"/>
+            <rect x="48" y="158" width="250" height="26" style="fill:var(--il-accent-2)" fill-opacity=".55"/>
+            <rect x="70" y="200" width="40" height="30" rx="5" style="fill:var(--il-tag)" fill-opacity=".9"/>
+            <path d="M70 215 H110 M90 200 V230" style="stroke:var(--il-tag-ink)" stroke-opacity=".35" stroke-width="1.5"/>
+            <text x="70" y="262" font-family="IBM Plex Mono, monospace" font-weight="600" font-size="14" letter-spacing="1" style="fill:var(--il-on-card)">•••• •••• •••• 4821</text>
+          </g>
+          <!-- alerte -->
+          <g>
+            <circle cx="452" cy="66" r="40" style="fill:var(--il-tag)"/>
+            <path d="M452 42 L476 84 H428 Z" style="fill:none;stroke:var(--il-tag-ink)" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M452 56 V70" style="stroke:var(--il-tag-ink)" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="452" cy="77" r="2.6" style="fill:var(--il-tag-ink)"/>
+          </g>
+          <!-- score -->
+          <rect x="40" y="40" width="176" height="58" rx="12" style="fill:var(--il-unit)"/>
+          <text x="58" y="64" font-family="IBM Plex Mono, monospace" font-weight="600" font-size="12" letter-spacing="1" style="fill:var(--il-board-ink)">SCORE DE FRAUDE</text>
+          <rect x="58" y="76" width="140" height="8" rx="4" style="fill:var(--il-d)"/>
+          <rect x="58" y="76" width="132" height="8" rx="4" style="fill:var(--il-tag)"/>
+        </svg>
+      </a>
+      <div class="body">
+        <div class="meta"><span class="label">Projet personnel</span><span class="label">Python · SQL · Spark</span></div>
+        <h3>Fraude à la carte bancaire : détecter, décider, expliquer, surveiller</h3>
+        <p>Chaîne complète d'un score de fraude : qualité des données et indicateurs de comportement en SQL, sept modèles comparés, seuil d'alerte fixé selon les coûts, explication des alertes, suivi de stabilité et tableau de bord Power BI.</p>
+        <div class="metric"><b>95 %</b><span>des fraudes détectées sur six mois de test avec le seuil d'alerte retenu (7 %)</span></div>
+        <p class="data-note">Transactions simulées (Kaggle) : fraude environ 85 fois plus fréquente en montant qu'en réalité, performances optimistes.</p>
+        <div class="tags"><span class="tag">SQL DuckDB</span><span class="tag">PySpark</span><span class="tag">LightGBM</span><span class="tag">SHAP</span><span class="tag">Suivi PSI</span><span class="tag">Power BI</span></div>
+        <div class="actions"><button class="btn primary" type="button" data-open="d-fraud">Lire l'étude de cas</button><a class="btn" href="https://github.com/essoreke-analyse/card-fraud-detection" target="_blank" rel="noopener">Code GitHub</a></div>
+      </div>
+    </article>
     <article class="card reveal" data-cat="ml">
-      <a class="cover" href="#" data-open="d-churn"><img src="assets/img/churn-profit.png" alt="Graphique : gain net selon la politique de contact" loading="lazy"></a>
+      <a class="cover" href="#" data-open="d-churn"><img src="assets/img/churn-profit.png" alt="Graphique : gain net estimé selon la politique de contact" loading="lazy"></a>
       <div class="body">
         <div class="meta"><span class="label">Projet personnel</span><span class="label">Python</span></div>
         <h3>Churn télécom : décider qui appeler</h3>
-        <p>Prédiction du départ client à 3 mois, transformée en règle de décision : qui contacter pour que la campagne de fidélisation soit rentable.</p>
-        <div class="metric"><b>0,947</b><span>de PR-AUC, 95 % des départs captés dans le top 20 %</span></div>
-        <div class="tags"><span class="tag">scikit-learn</span><span class="tag">Gradient boosting</span><span class="tag">CV imbriquée</span><span class="tag">pytest</span></div>
+        <p>Prédire le départ des clients d'un opérateur à 3 mois, puis transformer le score en règle de décision économique : qui contacter pour qu'une campagne de fidélisation soit rentable.</p>
+        <div class="metric"><b>0,947</b><span>de PR-AUC en validation croisée imbriquée ; 95 % des départs parmi les 20 % de clients les plus à risque</span></div>
+        <p class="data-note">Gain de campagne estimé sous hypothèses (coût et succès de l'offre, valeur client), non observé.</p>
+        <div class="tags"><span class="tag">scikit-learn</span><span class="tag">Gradient boosting</span><span class="tag">CV imbriquée</span><span class="tag">Calibration</span><span class="tag">pytest</span></div>
         <div class="actions"><button class="btn primary" type="button" data-open="d-churn">Lire l'étude de cas</button><a class="btn" href="https://github.com/essoreke-analyse/telecom-churn-retention" target="_blank" rel="noopener">Code GitHub</a></div>
       </div>
     </article>
-
-    <article class="card reveal" data-cat="bi">
-      <a class="cover" href="#" data-open="d-assurance"><img src="assets/img/ins-dashboard.png" alt="Tableau de bord Power BI de la sinistralité automobile" loading="lazy"></a>
-      <div class="body">
-        <div class="meta"><span class="label">Projet personnel</span><span class="label">Power BI · Python</span></div>
-        <h3>Sinistralité auto et tarification actuarielle</h3>
-        <p>Tableau de bord Power BI des profils qui coûtent le plus cher, vérifié en Python, puis transformé en grille tarifaire testée sur des contrats jamais vus.</p>
-        <div class="metric"><b>225 %</b><span>indice de prime pure des 18–25 ans une fois les sinistres graves écrêtés, contre 455 % en brut : un seul sinistre de 4,1 M€ faussait l'image</span></div>
-        <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">GLM Poisson & Gamma</span><span class="tag">Écrêtement</span><span class="tag">Tarification</span></div>
-        <div class="actions"><button class="btn primary" type="button" data-open="d-assurance">Lire l'étude de cas</button><a class="btn" href="https://github.com/essoreke-analyse/powerbi-insurance-profitability-analysis" target="_blank" rel="noopener">Code GitHub</a></div>
-      </div>
-    </article>
-
     <article class="card reveal" data-cat="ml">
       <a class="cover text" href="#" data-open="d-mextend" aria-label="Prévision des ventes">
         <svg viewBox="0 0 300 90" fill="none" aria-hidden="true"><path d="M0 70 L30 60 L60 64 L90 48 L120 52 L150 36 L180 40" stroke="#fff" stroke-width="3"/><path d="M180 40 L210 30 L240 34 L270 20 L300 22" stroke="#fff" stroke-width="3" stroke-dasharray="6 6"/><line x1="180" y1="0" x2="180" y2="90" stroke="#fff" stroke-opacity=".4"/></svg>
@@ -570,8 +584,8 @@ footer{padding-block:36px;color:var(--muted);font-size:.85rem;display:flex;justi
     <div class="job reveal">
       <div class="top"><h3>Analyste quantitative bénévole</h3><span class="when">2026 · en cours</span></div>
       <div class="org">Secours Catholique · délégation d'Eure-et-Loir</div>
-      <ul><li>Diagnostic des besoins sociaux de neuf zones à partir de six sources publiques (INSEE, CAF, RPLS)</li><li>Score de besoin composite et tests de robustesse pour guider la priorisation des actions</li><li>Rapport rédigé pour un public non technique, avec ses limites explicites</li><li>Prochaine étape : restitution des résultats dans un tableau de bord Looker Studio</li></ul>
-      <div class="tags"><span class="tag">R</span><span class="tag">Quarto</span><span class="tag">ggplot2</span><span class="tag">Excel</span><span class="tag">Looker Studio · à venir</span></div>
+      <ul><li>Diagnostic des besoins sociaux de neuf zones à partir de six sources publiques (INSEE, CAF, RPLS)</li><li>Score de besoin composite et tests de robustesse pour guider la priorisation des actions</li><li>Rapport rédigé pour un public non technique, avec ses limites explicites</li><li>Restitution dans un tableau de bord Looker Studio prévue, pas encore réalisée</li></ul>
+      <div class="tags"><span class="tag">R</span><span class="tag">Quarto</span><span class="tag">ggplot2</span><span class="tag">Python</span><span class="tag">Excel</span><span class="tag">Looker Studio · prévu</span></div>
     </div>
     <div class="job reveal">
       <div class="top"><h3>Ingénieure Analyse prédictive et modélisation statistique · stage</h3><span class="when">févr. – juil. 2026</span></div>
@@ -654,18 +668,18 @@ footer{padding-block:36px;color:var(--muted);font-size:.85rem;display:flex;justi
   <div class="dlg-head"><span class="label">Étude de cas · Secours Catholique</span><button class="icon-btn" type="button" data-close aria-label="Fermer">✕</button></div>
   <div class="dlg-body">
     <h3 id="t-secours">Diagnostic territorial des besoins sociaux</h3>
-    <p class="q">Le Secours Catholique d'Eure-et-Loir accompagne des personnes en précarité dans tout le département. Où concentrer ses moyens ? J'ai comparé neuf zones et les deux quartiers prioritaires de Chartres à partir de six sources publiques, dans un rapport Quarto avec des graphiques ggplot2.</p>
+    <div class="prob"><h4>Problématique métier</h4><p class="q">La délégation d'Eure-et-Loir accompagne des personnes en précarité dans tout le département, avec des moyens limités. Le besoin exprimé par l'équipe : savoir où la vulnérabilité sociale est la plus marquée pour prioriser ses actions, en complément de la connaissance de terrain des bénévoles. Ce diagnostic, réalisé bénévolement, reprend la démarche d'un premier travail mené par un bénévole sur six autres communes.</p></div>
     <div class="steps">
-      <div><h4>Question</h4><p>Quelle est la situation de chaque zone par rapport au département ? Lesquelles cumulent les besoins ? Que cache la moyenne de Chartres ?</p></div>
-      <div><h4>Méthode</h4><ul><li>5 indicateurs : pauvreté, chômage, RSA, HLM, aides au logement</li><li>Normalisation 0–100 et pondération 35/20/20/15/10</li><li>Taux recalculés depuis les effectifs, jamais moyennés</li><li>Secret statistique traité par l'intercommunalité</li><li>Classement testé sous 5 hypothèses</li></ul></div>
-      <div><h4>Résultat</h4><ul><li>Chartres en tête (87,5), puis Thiron-Gardais (78,6), 962 habitants</li><li>Les Clos : 43 % de pauvreté ; La Madeleine : 37 %</li><li>Extrémités du classement stables, milieu fragile</li></ul></div>
+      <div><h4>Données et périmètre</h4><ul><li>Neuf zones réparties dans six territoires du département, et les deux quartiers prioritaires de Chartres</li><li>Six sources publiques : INSEE Filosofi 2023 (pauvreté, niveau de vie), recensement 2023 (population, emploi, logement), CAF décembre 2024 (RSA, prime d'activité, aides au logement) ; pour les quartiers prioritaires, Filosofi 2021, CAF fin 2024 et RPLS 2025</li><li>Secret statistique : pour deux communes de moins de 2 000 habitants, taux de pauvreté de l'intercommunalité</li></ul></div>
+      <div><h4>Démarche et méthodes</h4><ul><li>Collecte, nettoyage et structuration des données avec R et Python</li><li>Taux recalculés à partir des effectifs, jamais par moyenne de pourcentages</li><li>Score multicritère : 5 indicateurs ramenés sur 0–100 et pondérés : pauvreté 35 %, chômage des 15–64 ans 20 %, foyers RSA pour 1 000 habitants 20 %, logements sociaux 15 %, aides au logement pour 1 000 habitants 10 %</li><li>Robustesse du classement testée sous 5 hypothèses (pondérations, pauvreté estimée)</li><li>Rapport HTML rédigé avec R Quarto pour un public non technique</li></ul></div>
+      <div><h4>Résultats principaux</h4><ul><li>Chartres (87,5) et Thiron-Gardais (78,6), commune rurale de 962 habitants, obtiennent les scores les plus élevés</li><li>Le besoin ne suit pas les territoires : le Drouais compte la zone la moins touchée (Bû) et l'une des plus touchées (Saint-Rémy-sur-Avre)</li><li>Quartiers prioritaires de Chartres : 43 % (Les Clos) et 37 % (La Madeleine) de pauvreté en 2021, contre 18,7 % pour la commune en 2023</li><li>Classement stable aux extrémités, plus fragile au milieu</li></ul></div>
     </div>
     <div class="insights">
       <figure class="insight">
         <a href="assets/img/sc-score.png" target="_blank" rel="noopener"><img src="assets/img/sc-score.png" alt="Score de besoin social par zone" loading="lazy"></a>
         <figcaption>
           <p class="read"><b>Comment lire :</b> chaque barre donne le score de besoin d'une zone, de 0 (la moins touchée des neuf) à 100 (la plus touchée). La couleur indique le territoire ; l'astérisque signale une pauvreté estimée à l'échelle de l'intercommunalité.</p>
-          <p class="take"><b>À retenir</b>Deux zones se détachent : Chartres (87,5) et Thiron-Gardais (78,6), une commune rurale de 962 habitants. Le besoin n'est donc pas seulement urbain, et il ne suit pas les territoires : le Drouais compte à la fois la zone la moins touchée (Bû) et l'une des plus touchées (Saint-Rémy-sur-Avre).</p>
+          <p class="take"><b>À retenir</b>Deux zones se détachent : Chartres (87,5) et Thiron-Gardais (78,6), une commune rurale de 962 habitants. Le besoin n'est donc pas seulement urbain, et il ne suit pas les territoires : le Drouais compte à la fois la zone la moins touchée (Bû) et l'une des plus touchées (Saint-Rémy-sur-Avre). Les écarts entre les zones intermédiaires sont trop faibles pour fonder une priorité entre elles.</p>
         </figcaption>
       </figure>
       <figure class="insight">
@@ -678,13 +692,14 @@ footer{padding-block:36px;color:var(--muted);font-size:.85rem;display:flex;justi
       <figure class="insight">
         <a href="assets/img/sc-qpv.png" target="_blank" rel="noopener"><img src="assets/img/sc-qpv.png" alt="Taux de pauvreté dans les quartiers prioritaires de Chartres" loading="lazy"></a>
         <figcaption>
-          <p class="read"><b>Comment lire :</b> taux de pauvreté des deux quartiers prioritaires de Chartres (en rouge), comparé à la commune entière et au département (en gris). Les années de source sont indiquées entre parenthèses.</p>
-          <p class="take"><b>À retenir</b>Aux Clos et à La Madeleine, 43 % et 37 % des habitants vivent sous le seuil de pauvreté : deux fois plus que la moyenne de Chartres, près de trois fois plus que le département. La moyenne communale masque ces poches de grande précarité, où l'action est la plus urgente.</p>
+          <p class="read"><b>Comment lire :</b> taux de pauvreté des deux quartiers prioritaires de Chartres (en rouge), comparé à la commune entière et au département (en gris). L'année de chaque source est indiquée entre parenthèses.</p>
+          <p class="take"><b>À retenir</b>Aux Clos et à La Madeleine, 43 % et 37 % des habitants vivent sous le seuil de pauvreté, soit environ deux fois le taux de Chartres. Les années diffèrent (2021 pour les quartiers, 2023 pour les repères), mais l'écart est trop grand pour s'expliquer par ce décalage. La moyenne communale masque ces poches de grande précarité.</p>
         </figcaption>
       </figure>
     </div>
-    <div class="decision"><b>Recommandation</b>Examiner en priorité Chartres, surtout ses quartiers prioritaires, et Thiron-Gardais. Ne pas départager La Ferté-Vidame, Saint-Rémy-sur-Avre et Châteauneuf-en-Thymerais : leurs écarts sont trop faibles. Confronter le classement à la connaissance de terrain des bénévoles.</div>
-    <div class="limits"><b>Limites</b><ul><li>Score relatif : un score bas ne veut pas dire absence de précarité</li><li>Effectifs CAF arrondis à 5, fragiles dans les petites communes</li><li>Années de source différentes (2021 à 2025)</li></ul></div>
+    <div class="decision"><b>Apports pour la décision</b>Examiner en priorité Chartres, et surtout ses quartiers prioritaires, ainsi que Thiron-Gardais ; ne pas départager La Ferté-Vidame, Saint-Rémy-sur-Avre et Châteauneuf-en-Thymerais, dont les écarts sont trop faibles ; adapter l'action au profil de besoin de chaque zone ; confronter le classement à la connaissance de terrain des bénévoles avant toute décision.</div>
+    <div class="caveats"><h4>Limites et précautions d'interprétation</h4><ul><li>Le score est un outil de comparaison relative entre les neuf zones, pas une mesure absolue de la pauvreté : un score bas ne veut pas dire absence de précarité.</li><li>Les millésimes diffèrent selon les sources (de 2021 à 2025) : les comparaisons entre périodes sont à lire avec prudence.</li><li>Les effectifs CAF sont arrondis à 5, ce qui fragilise les taux des petites communes ; la pauvreté de deux communes est estimée à l'échelle de l'intercommunalité.</li><li>Le choix des indicateurs et des poids est un jugement : l'ordre des zones intermédiaires varie selon les hypothèses.</li><li>Le diagnostic décrit des situations statistiques, pas les besoins exprimés par les personnes accompagnées.</li><li>La restitution dans un tableau de bord Looker Studio est prévue mais pas encore réalisée.</li></ul></div>
+    <div class="tech"><h4>Technologies</h4><div class="chips"><span class="chip">R</span><span class="chip">Quarto</span><span class="chip">ggplot2</span><span class="chip">Python</span><span class="chip">Excel</span><span class="chip">Données INSEE, CAF, RPLS</span></div></div>
   </div>
 </dialog>
 
@@ -692,39 +707,39 @@ footer{padding-block:36px;color:var(--muted);font-size:.85rem;display:flex;justi
   <div class="dlg-head"><span class="label">Étude de cas · Fraude bancaire</span><button class="icon-btn" type="button" data-close aria-label="Fermer">✕</button></div>
   <div class="dlg-body">
     <h3 id="t-fraud">Fraude à la carte bancaire : détecter, décider, expliquer, surveiller</h3>
-    <p class="q">Une banque doit décider en quelques millisecondes si un paiement par carte est frauduleux. Ses analystes ne peuvent vérifier qu'une petite partie des paiements : il faut donc classer les transactions de la plus suspecte à la moins suspecte, puis fixer un seuil d'alerte qui équilibre les pertes et le coût des vérifications. Données Kaggle simulées : 1,85 million de transactions (2019–2020), dont 0,5 % de fraudes.</p>
+    <div class="prob"><h4>Problématique métier</h4><p class="q">Une banque doit décider en quelques millisecondes si un paiement par carte est frauduleux. Ses analystes ne peuvent vérifier qu'une petite partie des paiements : il faut donc classer les transactions de la plus suspecte à la moins suspecte, puis fixer un seuil d'alerte qui équilibre les pertes dues aux fraudes et le coût des vérifications.</p></div>
     <div class="steps">
-      <div><h4>Données</h4><ul><li>15 contrôles de qualité en SQL ; montants extrêmes conservés, car le 1 % des plus gros montants contient 48 % des fraudes</li><li>Indicateurs de comportement par carte (1 h, 24 h, 7 j, 30 j) en SQL, sans aucune information future</li><li>Même calcul en PySpark pour passer à l'échelle, résultats identiques (testé)</li></ul></div>
-      <div><h4>Méthode</h4><ul><li>7 modèles comparés, découpage dans le temps (apprentissage 2019–mi-2020, test sur six mois)</li><li>Seuil d'alerte choisi pour minimiser pertes + coût des alertes, sur une période de validation</li><li>Explication de chaque alerte (valeurs de Shapley), suivi mensuel de la stabilité (PSI), 20 tests automatiques</li></ul></div>
-      <div><h4>Résultat</h4><ul><li>LightGBM : 97 % des fraudes et 99 % du montant fraudé repérés en examinant 0,5 % des paiements</li><li>Score calculé en moins d'une milliseconde</li><li>Sur six mois : 95 % des fraudes arrêtées, coût ramené de 1,13 M$ à environ 45 000 $</li></ul></div>
+      <div><h4>Données et périmètre</h4><ul><li>1 852 394 transactions <strong>simulées</strong> (générateur Sparkov, Kaggle), 999 cartes, 693 commerçants, de janvier 2019 à décembre 2020</li><li>9 651 fraudes, soit 0,52 % des transactions et 3,9 % des montants : en montant, environ 85 fois la référence réelle citée dans le projet (0,047 %, Observatoire de la sécurité des moyens de paiement, 2025)</li><li>15 contrôles de qualité en SQL ; montants extrêmes conservés, car le 1 % des plus gros montants contient 48 % des fraudes</li><li>Découpage dans le temps : apprentissage de janvier 2019 à juin 2020, test de juin à décembre 2020</li></ul></div>
+      <div><h4>Démarche et méthodes</h4><ul><li>Indicateurs de comportement par carte (1 h, 24 h, 7 j, 30 j) en SQL, sans information future (vérifié par des tests), et même calcul en PySpark</li><li>7 modèles comparés, du jeu de règles métier au boosting LightGBM</li><li>Seuil d'alerte choisi sur une période de validation (mars–juin 2020) pour minimiser pertes + coût des alertes, avec deux hypothèses : fraude non alertée perdue en totalité, alerte à 10 $</li><li>Explication de chaque alerte (valeurs de Shapley), suivi mensuel de la stabilité (PSI), 20 tests automatiques, tableau de bord Power BI</li></ul></div>
+      <div><h4>Résultats principaux</h4><ul><li>Classement : en examinant les 0,5 % de transactions les plus suspectes, LightGBM repère 97 % des fraudes et 99 % du montant fraudé</li><li>Décision : avec le seuil de 7 %, 95 % des fraudes détectées sur les six mois de test, pour environ 12 alertes par jour</li><li>Coût estimé dans ce scénario : de 1,13 M$ sans alerte à environ 45 000 $ (pertes restantes et coût des alertes)</li><li>Temps de calcul mesuré : 0,07 à 0,25 ms par transaction selon l'ordinateur</li></ul></div>
     </div>
     <div class="insights">
       <figure class="insight">
         <a href="assets/img/fraud-comparaison.png" target="_blank" rel="noopener"><img src="assets/img/fraud-comparaison.png" alt="Comparaison des sept modèles de détection" loading="lazy"></a>
         <figcaption>
           <p class="read"><b>Comment lire :</b> à gauche, la part des fraudes repérées par chaque méthode quand les analystes examinent 0,5 % des paiements (la meilleure en orange). À droite, chaque courbe montre l'équilibre entre repérer plus de fraudes (vers la droite) et avoir moins de fausses alertes (vers le haut) : plus la courbe reste haute longtemps, meilleure est la méthode.</p>
-          <p class="take"><b>À retenir</b>Le boosting (LightGBM) repère 97 % des fraudes, contre 60 % pour des règles écrites à la main, avec trois fois moins de fausses alertes. Sa force : il combine les signaux. Un achat de 11 $ n'a rien de suspect ; il le devient la nuit, sur une carte qui vient de dépenser 2 000 $ dans la journée.</p>
+          <p class="take"><b>À retenir</b>Sur ce classement, le boosting (LightGBM) repère 97 % des fraudes, contre 60 % pour des règles écrites à la main, avec trois fois moins de fausses alertes. Sa force : il combine les signaux. Un achat de 11 $ n'a rien de suspect ; il le devient la nuit, sur une carte qui vient de dépenser 2 000 $ dans la journée. Ces pourcentages portent sur des données simulées et seraient plus bas sur des données réelles.</p>
         </figcaption>
       </figure>
       <figure class="insight">
         <a href="assets/img/fraud-seuil.png" target="_blank" rel="noopener"><img src="assets/img/fraud-seuil.png" alt="Choix du seuil d'alerte selon les coûts" loading="lazy"></a>
         <figcaption>
           <p class="read"><b>Comment lire :</b> l'axe horizontal est le seuil d'alerte. En orange, les pertes dues aux fraudes manquées (elles montent quand on alerte moins) ; en gris, le coût des vérifications (il baisse) ; en bleu, la somme des deux. Le meilleur seuil est le point le plus bas de la courbe bleue (ligne pointillée).</p>
-          <p class="take"><b>À retenir</b>On vérifie tout paiement qui a au moins 7 chances sur 100 d'être une fraude. Cela paraît bas, mais une fraude manquée coûte en moyenne environ 500 $, contre 10 $ pour une vérification : il vaut mieux vérifier large. Résultat : une douzaine d'alertes par jour et un coût de la fraude divisé par 25.</p>
+          <p class="take"><b>À retenir</b>On vérifie tout paiement qui a au moins 7 chances sur 100 d'être une fraude : une fraude manquée coûte en moyenne environ 500 $, contre 10 $ supposés pour une vérification. Avec ce seuil, 95 % des fraudes sont détectées sur la période de test, et le coût estimé passe de 1,13 M$ à environ 45 000 $. C'est une estimation issue du scénario de décision, pas une économie constatée.</p>
         </figcaption>
       </figure>
       <figure class="insight">
         <a href="assets/img/fraud-explications.png" target="_blank" rel="noopener"><img src="assets/img/fraud-explications.png" alt="Explication de trois alertes" loading="lazy"></a>
         <figcaption>
           <p class="read"><b>Comment lire :</b> chaque panneau est un paiement en alerte. Les barres montrent les éléments qui ont fait monter son score : plus une barre est longue, plus cet élément a pesé dans la décision.</p>
-          <p class="take"><b>À retenir</b>Chaque alerte s'explique, ce qui permet à l'analyste de justifier son appel au client. À gauche, une grosse fraude (1 062 $ en ligne à 23 h). Au milieu, une petite fraude de 11 $, repérée parce que la carte a déjà dépensé plus de 2 000 $ dans la journée : un épisode de fraude en cours. À droite, une fausse alerte qu'un analyste humain aurait aussi trouvée suspecte. Le modèle n'utilise ni le sexe ni l'identité du client.</p>
+          <p class="take"><b>À retenir</b>Chaque alerte s'explique, ce qui permet à l'analyste de justifier son appel au client. À gauche, une grosse fraude (1 062 $ en ligne à 23 h). Au milieu, une petite fraude de 11 $, repérée parce que la carte a déjà dépensé plus de 2 000 $ dans la journée. À droite, une fausse alerte qu'un analyste humain aurait aussi trouvée suspecte. Le sexe du client est exclu des variables.</p>
         </figcaption>
       </figure>
       <figure class="insight">
         <a href="assets/img/fraud-psi.png" target="_blank" rel="noopener"><img src="assets/img/fraud-psi.png" alt="Suivi de la stabilité du modèle et taux de détection mensuel" loading="lazy"></a>
         <figcaption>
           <p class="read"><b>Comment lire :</b> à gauche, un indicateur de stabilité (PSI) mesure chaque mois si les paiements ressemblent à ceux de l'apprentissage : sous 0,10 c'est stable, au-delà de 0,25 (zone rouge) les comportements ont nettement changé. À droite, la part des fraudes réellement arrêtées chaque mois.</p>
-          <p class="take"><b>À retenir</b>En décembre, le nombre d'achats double avec les fêtes et l'alarme se déclenche. Pourtant, le modèle arrête 99 % des fraudes ce mois-là, car il avait déjà vu un mois de décembre. Une alarme de stabilité doit déclencher une analyse, pas un remplacement automatique du modèle.</p>
+          <p class="take"><b>À retenir</b>En décembre, le nombre d'achats double avec les fêtes et l'indicateur des transactions sur 7 jours passe dans le rouge, alors que le score reste stable et que 99 % des fraudes sont arrêtées ce mois-là. Une alarme de stabilité doit déclencher une analyse, pas un remplacement automatique du modèle.</p>
         </figcaption>
       </figure>
     </div>
@@ -733,14 +748,15 @@ footer{padding-block:36px;color:var(--muted);font-size:.85rem;display:flex;justi
       <figure class="insight">
         <a href="assets/img/fraud-dashboard.png" target="_blank" rel="noopener"><img src="assets/img/fraud-dashboard.png" alt="Tableau de bord Power BI : synthèse de la détection de fraude" loading="lazy"></a>
         <figcaption>
-          <p class="read"><b>Comment lire :</b> la page de synthèse donne les chiffres clés de la période, l'évolution mois par mois des fraudes arrêtées (en bleu) et manquées (en rouge), et le taux de fraude par catégorie de commerce. Deux autres pages présentent la file d'alertes des analystes et le suivi du modèle.</p>
-          <p class="take"><b>À retenir</b>En un coup d'œil : la quasi-totalité des fraudes est arrêtée chaque mois, les achats en ligne sont les plus risqués, et chaque dollar consacré à l'examen des alertes évite environ 46 $ de fraude.</p>
+          <p class="read"><b>Comment lire :</b> la page de synthèse donne les chiffres clés de la période de test, l'évolution mois par mois des fraudes arrêtées (en bleu) et manquées (en rouge), et le taux de fraude par catégorie de commerce. Deux autres pages présentent la file d'alertes des analystes et le suivi du modèle.</p>
+          <p class="take"><b>À retenir</b>En un coup d'œil : la quasi-totalité des fraudes est arrêtée chaque mois et les achats en ligne sont les plus risqués. Dans le scénario retenu, chaque dollar consacré à l'examen des alertes évite environ 46 $ de fraude.</p>
         </figcaption>
       </figure>
     </div>
-    <div class="decision"><b>Recommandations</b>Retenir le score LightGBM avec une alerte dès 7 % de probabilité ; garder les petits montants dans les alertes, car un fraudeur teste souvent la carte avec un petit achat avant les gros ; afficher la raison principale de chaque alerte aux analystes ; suivre le PSI chaque mois et analyser toute alarme avant de réentraîner le modèle.</div>
-    <div class="limits"><b>Limites</b><ul><li>Données simulées : fraude environ 85 fois plus fréquente qu'en réalité, donc des performances optimistes ; la méthode, elle, est transposable</li><li>Coût d'une alerte fixé à 10 $ par hypothèse (analyse de sensibilité dans le notebook)</li><li>Fraude par manipulation du client (il valide lui-même le paiement) non couverte</li></ul></div>
-    <a class="btn" href="https://github.com/essoreke-analyse/card-fraud-detection" target="_blank" rel="noopener" style="justify-self:start">Voir le code sur GitHub</a>
+    <div class="decision"><b>Apports pour la décision</b>Le projet montre comment passer d'un score à une décision : retenir le score LightGBM avec une alerte dès 7 % de probabilité ; garder les petits montants dans les alertes, car un fraudeur teste souvent la carte avec un petit achat avant les gros ; afficher la raison principale de chaque alerte aux analystes ; suivre le PSI chaque mois et analyser toute alarme avant de réentraîner le modèle.</div>
+    <div class="caveats"><h4>Limites et précautions d'interprétation</h4><ul><li>Les transactions sont simulées : en montant, la fraude y est environ 85 fois plus fréquente que la référence réelle citée dans le projet, et ses montants sont très typés.</li><li>Les performances absolues (97 %, 99 %, 95 %) sont donc optimistes et ne se transposent pas directement à une banque réelle ; la méthode et le classement des modèles, eux, sont transposables.</li><li>La baisse de coût de 1,13 M$ à environ 45 000 $ est une estimation qui dépend des hypothèses (alerte à 10 $, fraude non alertée perdue en totalité), pas une économie réalisée.</li><li>Le temps de calcul a été mesuré sur un ordinateur personnel : ce n'est pas une garantie de latence en production.</li><li>La fraude par manipulation du client, qui valide lui-même le paiement, n'est pas couverte.</li></ul></div>
+    <div class="tech"><h4>Technologies</h4><div class="chips"><span class="chip">SQL (DuckDB)</span><span class="chip">PySpark</span><span class="chip">Python : LightGBM, scikit-learn, SHAP</span><span class="chip">Power BI, DAX</span><span class="chip">pytest</span></div></div>
+    <div class="links" style="margin-top:0"><a class="btn" href="https://github.com/essoreke-analyse/card-fraud-detection" target="_blank" rel="noopener">Voir le code sur GitHub</a></div>
   </div>
 </dialog>
 
@@ -748,48 +764,49 @@ footer{padding-block:36px;color:var(--muted);font-size:.85rem;display:flex;justi
   <div class="dlg-head"><span class="label">Étude de cas · Pricing et promotions</span><button class="icon-btn" type="button" data-close aria-label="Fermer">✕</button></div>
   <div class="dlg-body">
     <h3 id="t-promo">Promotions et prix en grande distribution : ce qui est rentable</h3>
-    <p class="q">Une baisse de prix ou une promotion fait-elle vraiment vendre plus, et lesquelles rapportent ? J'ai analysé 156 semaines de ventes (2009–2012) de 55 produits dans 77 magasins américains : pizza surgelée, céréales, bain de bouche et bretzels. Données publiques dunnhumby, 524 950 lignes.</p>
+    <div class="prob"><h4>Problématique métier</h4><p class="q">Une enseigne finance des remises et de la mise en avant (prospectus, présentoirs) sans savoir lesquelles créent réellement des ventes supplémentaires, ni lesquelles se rentabilisent. L'objectif est de mesurer l'effet incrémental de chaque mécanique et sa rentabilité selon la marge, puis de fournir un outil pour simuler une promotion avant de la lancer.</p></div>
     <div class="steps">
-      <div><h4>Données</h4><ul><li>Base DuckDB et requêtes SQL (fonctions de fenêtrage, jointures calendaires)</li><li>Contrôles qualité : 209 lignes exclues, 13 700 doublons de jointure détectés et corrigés</li><li>Pipeline unique, 61 tests automatisés à chaque mise à jour (GitHub Actions)</li></ul></div>
-      <div><h4>Méthode</h4><ul><li>Élasticités-prix propres et croisées, effets fixes, rétrécissement bayésien empirique</li><li>Ventes de base contre volume additionnel, ROI et marge minimale de chaque promotion</li><li>Prévision LightGBM à 1–4 semaines, back-test glissant sur 28 semaines, scénarios P10–P90</li></ul></div>
-      <div><h4>Résultat</h4><ul><li>Prospectus + présentoir multiplient les ventes par 3 à 5 ; la remise seule ajoute 20 à 60 %</li><li>Les promotions « prix seul » : 22 % du budget, environ deux tiers des pertes de marge</li><li>Prévision : WAPE de 29 %, contre 45 % pour une moyenne mobile</li></ul></div>
+      <div><h4>Données et périmètre</h4><ul><li>dunnhumby « Breakfast at the Frat » : 524 950 lignes brutes, 77 magasins, 55 produits, 156 semaines (2009–2012)</li><li>4 catégories : céréales, pizza surgelée, bain de bouche, bretzels</li><li>Contrôles qualité en SQL : 209 lignes inexploitables exclues, environ 13 700 lignes dupliquées par une jointure détectées et corrigées</li><li>Panel hebdomadaire magasin × produit construit en SQL (DuckDB)</li></ul></div>
+      <div><h4>Démarche et méthodes</h4><ul><li>Élasticités-prix propres et croisées, deux spécifications présentées comme bornes, rétrécissement bayésien empirique</li><li>Décomposition des ventes en promotion : ventes de base, effet de la remise, effet de la mise en avant</li><li>ROI et marge minimale de chaque mécanique, sous trois hypothèses de marge (25, 35 et 45 %)</li><li>Prévision LightGBM à 1–4 semaines, back-test glissant sur les 28 dernières semaines, comparée à une moyenne mobile et à la même semaine de l'année précédente</li><li>Pipeline reproductible (61 tests, GitHub Actions) et application Streamlit</li></ul></div>
+      <div><h4>Résultats principaux</h4><ul><li>Hausse brute des ventes : ×3 à ×5 avec prospectus et présentoir, +20 à +60 % avec une remise seule</li><li>Effet de la mise en avant à prix égal : +12 % à +52 % de volume</li><li>Remise seule : 53 à 86 % des ventes en promotion auraient eu lieu sans promotion ; aucune catégorie n'est rentable aux marges usuelles</li><li>Meilleur cas documenté : le présentoir sur les bretzels, rentable même à 25 % de marge</li><li>Back-test : WAPE de 29 % pour LightGBM, contre 45 % pour la moyenne mobile</li></ul></div>
     </div>
     <div class="insights">
       <figure class="insight">
-        <a href="assets/img/promo-lift.png" target="_blank" rel="noopener"><img src="assets/img/promo-lift.png" alt="Hausse des ventes selon la mécanique promotionnelle, par catégorie" loading="lazy"></a>
+        <a href="assets/img/promo-lift.png" target="_blank" rel="noopener"><img src="assets/img/promo-lift.png" alt="Hausse brute des ventes selon la mécanique promotionnelle, par catégorie" loading="lazy"></a>
         <figcaption>
           <p class="read"><b>Comment lire :</b> chaque barre indique combien de fois les ventes d'une semaine de promotion dépassent celles d'une semaine normale (la ligne pointillée, à 1, signifie « aucun effet »), selon le type de promotion : remise seule (TPR only), présentoir (Display), prospectus (Feature) ou les deux.</p>
-          <p class="take"><b>À retenir</b>Ce qui fait vendre, c'est la mise en avant, pas la remise. Avec prospectus et présentoir, les ventes sont multipliées par 3 à 5 ; une simple étiquette de remise ne les augmente que de 20 à 60 %. Le classement est le même dans les quatre catégories.</p>
+          <p class="take"><b>À retenir</b>Avec prospectus et présentoir, les ventes de la semaine sont multipliées par 3 à 5 ; avec une simple étiquette de remise, elles augmentent de 20 à 60 %. Il s'agit d'une hausse brute, qui mélange l'effet de la remise et celui de la mise en avant, et qui inclut des ventes qui auraient eu lieu de toute façon : l'effet réellement incrémental se lit sur le graphique suivant.</p>
         </figcaption>
       </figure>
       <figure class="insight">
         <a href="assets/img/promo-decomposition.png" target="_blank" rel="noopener"><img src="assets/img/promo-decomposition.png" alt="Origine du volume vendu en promotion : ventes de base, effet de la remise, effet de la mise en avant" loading="lazy"></a>
         <figcaption>
           <p class="read"><b>Comment lire :</b> pour chaque type de promotion, la barre découpe les ventes de la semaine en trois parts : en gris, ce qui se serait vendu de toute façon ; en bleu, ce qu'ajoute la remise ; en orange, ce qu'ajoute la mise en avant.</p>
-          <p class="take"><b>À retenir</b>Avec une remise seule, 53 % (pizza) à 86 % (bretzels) des ventes auraient eu lieu sans promotion : l'enseigne brade surtout des ventes déjà acquises. Avec prospectus et présentoir, 59 à 78 % des ventes sont réellement additionnelles. C'est pourquoi les promotions « prix seul » ont coûté environ 436 000 $ de marge en trois ans.</p>
+          <p class="take"><b>À retenir</b>Avec une remise seule, 53 % (pizza) à 86 % (bretzels) des ventes en promotion auraient eu lieu sans promotion : la remise est surtout accordée sur des ventes déjà acquises. Avec prospectus et présentoir, 59 à 78 % des ventes sont incrémentales. Avec une marge supposée de 35 %, les promotions « prix seul » ont fait perdre environ 436 000 $ de marge brute en trois ans ; ce montant change avec l'hypothèse de marge.</p>
         </figcaption>
       </figure>
       <figure class="insight">
         <a href="assets/img/promo-forecast.png" target="_blank" rel="noopener"><img src="assets/img/promo-forecast.png" alt="Exemple de prévision hebdomadaire pour une pizza dans un magasin" loading="lazy"></a>
         <figcaption>
-          <p class="read"><b>Comment lire :</b> ventes réelles d'une pizza dans un magasin (en noir), prévision du modèle (en orange, avec sa fourchette basse–haute) et moyenne mobile (en pointillés). Les bandes grises sont les semaines de promotion.</p>
-          <p class="take"><b>À retenir</b>Une prévision classique rate les pics de promotion et sous-estime ces semaines de 35 %, ce qui provoque des ruptures de stock. Le modèle, qui connaît le calendrier des promotions, suit les pics : son erreur est de 29 % contre 45 %, sans sous-estimer ni surestimer.</p>
+          <p class="read"><b>Comment lire :</b> ventes réelles d'une pizza dans un magasin (en noir), prévision du modèle (en orange, avec sa fourchette basse–haute P10–P90) et moyenne mobile (en pointillés). Les bandes grises sont les semaines de promotion.</p>
+          <p class="take"><b>À retenir</b>Dans le back-test décrit (28 dernières semaines, calendrier promotionnel connu à l'avance), la moyenne mobile sous-estime les semaines de promotion de 35 %, alors que LightGBM suit les pics : WAPE de 29 % contre 45 %. La fourchette P10–P90 contient la vente réelle 77 % du temps, pour une cible de 80 %. Ces résultats mesurent la performance sur cette période passée ; ils ne garantissent pas la performance future.</p>
         </figcaption>
       </figure>
     </div>
     <div class="models">
       <h4>Application et assistant IA</h4>
-      <figure class="insight" style="margin-bottom:14px">
+      <figure class="insight">
         <a href="assets/img/promo-app.png" target="_blank" rel="noopener"><img src="assets/img/promo-app.png" alt="Simulateur de promotion dans l'application Streamlit" loading="lazy"></a>
         <figcaption>
           <p class="read"><b>Comment lire :</b> on choisit un produit, une remise, la mise en avant et une marge ; l'application calcule les ventes, la marge et le ROI, et la courbe montre la marge obtenue pour chaque niveau de remise.</p>
-          <p class="take"><b>À retenir</b>Un responsable de catégorie peut tester une promotion avant de la lancer. Exemple : avec prospectus et présentoir, la pizza DiGiorno rapporte le plus de marge avec la plus petite remise. C'est la mise en avant, et non la profondeur de la remise, qui crée le volume.</p>
+          <p class="take"><b>À retenir</b>Un responsable de catégorie peut tester une promotion avant de la lancer. Exemple : avec prospectus et présentoir, la pizza DiGiorno rapporte le plus de marge avec la plus petite remise. Dans ces données, c'est la mise en avant, plus que la profondeur de la remise, qui crée le volume.</p>
         </figcaption>
       </figure>
-      <p class="note" style="margin-top:0">L'application Streamlit propose un simulateur de promotion (remise, mise en avant, marge : volume, marge et ROI), l'exploration des prévisions et un assistant IA qui répond en français ou en anglais en appelant des outils qui lisent les tables de résultats : chaque chiffre vient de l'analyse. L'assistant est évalué automatiquement sur 20 questions et obtient 20/20, toutes ses réponses s'appuyant sur un appel d'outil.</p>
+      <p class="note" style="margin-top:12px">L'assistant IA répond en français ou en anglais en appelant des outils qui lisent les tables de résultats : chaque chiffre vient de l'analyse. Il obtient 20/20 sur un jeu d'évaluation de 20 questions, noté automatiquement, avec une exécution par version. Ce score montre qu'il traite correctement ces scénarios ; ce n'est pas une preuve de fiabilité générale.</p>
     </div>
-    <div class="decision"><b>Recommandations</b>Arrêter progressivement les promotions « prix seul » et réaffecter ce budget au présentoir ; faire du présentoir avec une remise modérée la mécanique par défaut sur les bretzels ; garder prospectus + présentoir sur la pizza et les céréales seulement au-delà d'environ 35 % de marge ; juger chaque promotion sur la marge additionnelle, pas sur la hausse de volume.</div>
-    <div class="limits"><b>Limites</b><ul><li>Marges des produits non disponibles : résultats donnés à 25, 35 et 45 % de marge</li><li>La plupart des changements de prix touchent toute l'enseigne : deux spécifications présentées comme bornes</li><li>Scénarios P10–P90 un peu trop étroits (77 % de couverture pour 80 % visés)</li></ul></div>
+    <div class="decision"><b>Apports pour la décision</b>Arrêter progressivement les promotions « prix seul » et réaffecter ce budget au présentoir ; faire du présentoir avec une remise modérée la mécanique par défaut sur les bretzels ; garder prospectus et présentoir sur la pizza et les céréales seulement au-delà d'environ 35 % de marge ; juger chaque promotion sur la marge incrémentale, pas sur la hausse de volume ; planifier les approvisionnements avec une prévision qui lit le calendrier promotionnel. Ces recommandations valent pour les catégories et les magasins étudiés.</div>
+    <div class="caveats"><h4>Limites et précautions d'interprétation</h4><ul><li>Les marges réelles des produits ne sont pas connues : le ROI et la marge perdue sont calculés sous hypothèses (25, 35 et 45 % de marge).</li><li>Résultats limités à 4 catégories, 77 magasins américains et la période 2009–2012 : ils ne se généralisent pas à toute la grande distribution.</li><li>La plupart des changements de prix touchent toute l'enseigne : les élasticités sont données sous deux spécifications, présentées comme bornes.</li><li>Le back-test mesure une performance passée sur un dispositif précis ; la fourchette P10–P90 est un peu trop étroite (77 % pour 80 % visés) et doit être calibrée avant usage.</li><li>L'évaluation de l'assistant IA porte sur 20 questions rédigées en même temps que l'assistant, notées automatiquement, avec une seule exécution par version.</li></ul></div>
+    <div class="tech"><h4>Technologies</h4><div class="chips"><span class="chip">SQL (DuckDB)</span><span class="chip">Python : pandas, statsmodels, LightGBM</span><span class="chip">Streamlit, Plotly</span><span class="chip">LLM tool calling</span><span class="chip">pytest, GitHub Actions</span></div></div>
     <div class="links" style="margin-top:0"><a class="btn primary" href="https://promo-pricing-analytics.streamlit.app" target="_blank" rel="noopener">Ouvrir l'application</a><a class="btn" href="https://github.com/essoreke-analyse/promo-pricing-analytics" target="_blank" rel="noopener">Voir le code sur GitHub</a></div>
   </div>
 </dialog>
@@ -797,78 +814,80 @@ footer{padding-block:36px;color:var(--muted);font-size:.85rem;display:flex;justi
 <dialog id="d-churn" aria-labelledby="t-churn">
   <div class="dlg-head"><span class="label">Étude de cas · Rétention client</span><button class="icon-btn" type="button" data-close aria-label="Fermer">✕</button></div>
   <div class="dlg-body">
-    <h3 id="t-churn">Prédire le churn, puis décider qui appeler</h3>
-    <p class="q">Une offre de rétention coûte de l'argent et ne marche qu'une fois sur trois. Un modèle qui prédit « personne ne part » a déjà 84,3 % d'accuracy. La vraie question est : quels clients contacter pour que la campagne rapporte ?</p>
+    <h3 id="t-churn">Churn télécom : décider qui appeler</h3>
+    <div class="prob"><h4>Problématique métier</h4><p class="q">Un opérateur veut envoyer une offre de fidélisation aux clients qui risquent de partir. Chaque offre coûte de l'argent et ne fonctionne qu'une partie du temps : la vraie question n'est pas « le modèle est-il précis ? », mais « quels clients contacter pour que la campagne soit rentable ? ».</p></div>
     <div class="steps">
-      <div><h4>Question</h4><p>3 150 clients, 15,7 % de départs. Qui cibler, et combien ça rapporte selon le coût et le taux de succès de l'offre ?</p></div>
-      <div><h4>Méthode</h4><ul><li>Tests χ², V de Cramér, Mann-Whitney</li><li>Validation croisée imbriquée, stratifiée et groupée</li><li>Règle de gain espéré : p × succès × valeur − coût &gt; 0</li><li>Version « alerte précoce » sans variables tardives</li><li>39 tests pytest, configuration YAML</li></ul></div>
-      <div><h4>Résultat</h4><ul><li>ROC-AUC 0,987, PR-AUC 0,947 ; 95 % des départs dans le top 20 %</li><li>En contactant 12 % des clients, on touche 66 % des départs</li><li>Brier 0,030 : probabilités bien calibrées</li><li>Rentable sur toute la grille d'hypothèses (succès de 10 à 50 %, coût de 5 à 20)</li></ul></div>
+      <div><h4>Données et périmètre</h4><ul><li>Iranian Churn (UCI) : 3 150 clients, 13 variables résumant les 9 premiers mois d'abonnement ; départ observé à la fin du 12ᵉ mois</li><li>495 départs, soit 15,7 % de l'échantillon : un modèle qui prédirait « personne ne part » aurait déjà 84,3 % de bonnes réponses</li><li>300 lignes en double (9,5 %), jamais réparties entre apprentissage et test</li></ul></div>
+      <div><h4>Démarche et méthodes</h4><ul><li>Tests statistiques adaptés à chaque type de variable (khi-deux, V de Cramér, Mann-Whitney)</li><li>Validation croisée imbriquée, stratifiée et groupée à cinq plis ; quatre modèles comparés</li><li>Deux versions : modèle complet, et version « alerte précoce » sans les variables de plainte et d'inactivité, qui signalent souvent une décision déjà prise</li><li>Calibration des probabilités, puis règle du gain attendu (probabilité × succès × valeur − coût > 0) et analyse de sensibilité</li><li>39 tests automatiques (pytest), configuration YAML</li></ul></div>
+      <div><h4>Résultats principaux</h4><ul><li>Gradient boosting retenu : PR-AUC de 0,947 (hasard : 0,157), ROC-AUC de 0,987</li><li>95 % des départs retrouvés parmi les 20 % de clients les plus à risque, contre 79 % pour la régression logistique</li><li>Version alerte précoce : PR-AUC de 0,906, en se privant des signaux tardifs</li><li>Règle du gain attendu : environ 12 % des clients ciblés, 66 % des départs touchés</li><li>Gain net estimé : +13 054 dans le scénario principal, environ +6 800 dans un scénario prudent pour les clients déjà inactifs</li></ul></div>
     </div>
     <div class="insights">
       <figure class="insight">
-        <a href="assets/img/churn-profit.png" target="_blank" rel="noopener"><img src="assets/img/churn-profit.png" alt="Gain net de la campagne selon la politique de contact" loading="lazy"></a>
+        <a href="assets/img/churn-profit.png" target="_blank" rel="noopener"><img src="assets/img/churn-profit.png" alt="Gain net estimé de la campagne selon la politique de contact" loading="lazy"></a>
         <figcaption>
-          <p class="read"><b>Comment lire :</b> gain net de la campagne de fidélisation selon la façon de choisir les clients à contacter. En orange, une perte ; en bleu, un gain (en unités de valeur client).</p>
-          <p class="take"><b>À retenir</b>Contacter tout le monde fait perdre de l'argent (−12 966) : on paie une offre à des milliers de clients qui ne seraient jamais partis. La règle du gain attendu, qui ne contacte que 12 % des clients, obtient le meilleur gain (+13 054), et elle se calcule avant la campagne.</p>
+          <p class="read"><b>Comment lire :</b> gain net estimé de la campagne de fidélisation selon la façon de choisir les clients à contacter, avec une offre à 10 et un taux de succès de 30 % supposés. En orange, une perte ; en bleu, un gain, dans l'unité de la valeur client, non documentée.</p>
+          <p class="take"><b>À retenir</b>Contacter tout le monde ferait perdre de l'argent (−12 966) : on paierait une offre à des milliers de clients qui ne seraient jamais partis. La règle du gain attendu, qui ne contacte qu'environ 12 % des clients, obtient le meilleur gain estimé (+13 054), et elle se calcule avant la campagne. Ces montants sont des estimations sous hypothèses, pas des résultats observés.</p>
         </figcaption>
       </figure>
       <figure class="insight">
-        <a href="assets/img/churn-curve.png" target="_blank" rel="noopener"><img src="assets/img/churn-curve.png" alt="Courbe de profit selon la part de clients contactés" loading="lazy"></a>
+        <a href="assets/img/churn-curve.png" target="_blank" rel="noopener"><img src="assets/img/churn-curve.png" alt="Courbe de profit estimé selon la part de clients contactés" loading="lazy"></a>
         <figcaption>
-          <p class="read"><b>Comment lire :</b> on contacte les clients du plus risqué au moins risqué (axe horizontal) ; la courbe donne le gain net cumulé. La ligne rouge marque le meilleur point.</p>
-          <p class="take"><b>À retenir</b>Le gain monte vite puis redescend : au-delà d'environ 20 % des clients, chaque contact supplémentaire coûte plus qu'il ne rapporte, et au-delà de 60 % la campagne devient déficitaire. La clé, c'est de cibler une minorité bien choisie.</p>
+          <p class="read"><b>Comment lire :</b> on contacte les clients du plus risqué au moins risqué (axe horizontal) ; la courbe donne le gain net estimé cumulé. La ligne rouge marque le meilleur point.</p>
+          <p class="take"><b>À retenir</b>Le gain estimé monte vite puis redescend : au-delà d'environ 20 % des clients, chaque contact supplémentaire coûte plus qu'il ne rapporte, et au-delà de 60 % la campagne devient déficitaire. La clé, c'est de cibler une minorité bien choisie.</p>
         </figcaption>
       </figure>
     </div>
-    <div class="decision"><b>Recommandation</b>Contacter environ 12 % des clients avec la règle de gain espéré, en présentant le gain comme une fourchette : de +6 800 à +13 000 selon la réaction des clients déjà inactifs. Lancer d'abord la campagne en test A/B pour mesurer le vrai taux de succès de l'offre, et surveiller la baisse de fréquence d'appel comme signal précoce.</div>
-    <div class="limits"><b>Limites</b><ul><li>Un modèle de churn prédit qui va partir, pas qui réagira à l'offre</li><li>Coût et taux de succès de l'offre supposés ; unité de la valeur client non documentée</li><li>Associations, pas causalités</li></ul></div>
-    <a class="btn" href="https://github.com/essoreke-analyse/telecom-churn-retention" target="_blank" rel="noopener" style="justify-self:start">Voir le code sur GitHub</a>
+    <div class="decision"><b>Apports pour la décision</b>Le projet transforme un score statistique en règle de décision économique : contacter environ 12 % des clients avec la règle du gain attendu, en présentant le gain comme une fourchette (d'environ +6 800 à +13 054 selon la réaction des clients déjà inactifs) ; lancer d'abord la campagne en test A/B pour mesurer le vrai taux de succès de l'offre ; utiliser la version alerte précoce pour repérer les clients encore actifs, qu'une offre peut réellement convaincre ; surveiller la baisse de fréquence d'appel comme signal précoce.</div>
+    <div class="caveats"><h4>Limites et précautions d'interprétation</h4><ul><li>Le gain net est une estimation, pas une économie réalisée : il dépend du coût de l'offre, de son taux de succès et de la valeur client, tous supposés.</li><li>L'unité de la valeur client (customer_value) n'est pas documentée dans le jeu de données.</li><li>Le modèle prédit le départ, pas la réaction à une offre : seul un test A/B permettrait de mesurer l'effet réel d'une campagne de fidélisation.</li><li>Les liens observés (contrats, appels échoués) sont des associations, pas des causes.</li><li>Pas de dates ni d'identifiant client : pas de validation dans le temps ; les 125 départs encore actifs rendent les mesures sur ce groupe plus incertaines.</li></ul></div>
+    <div class="tech"><h4>Technologies</h4><div class="chips"><span class="chip">Python</span><span class="chip">scikit-learn</span><span class="chip">Gradient boosting</span><span class="chip">pytest</span><span class="chip">YAML</span></div></div>
+    <div class="links" style="margin-top:0"><a class="btn" href="https://github.com/essoreke-analyse/telecom-churn-retention" target="_blank" rel="noopener">Voir le code sur GitHub</a></div>
   </div>
 </dialog>
 
 <dialog id="d-assurance" aria-labelledby="t-assurance">
-  <div class="dlg-head"><span class="label">Étude de cas · Assurance auto</span><button class="icon-btn" type="button" data-close aria-label="Fermer">✕</button></div>
+  <div class="dlg-head"><span class="label">Étude de cas · Assurance automobile</span><button class="icon-btn" type="button" data-close aria-label="Fermer">✕</button></div>
   <div class="dlg-body">
-    <h3 id="t-assurance">Sinistralité auto et tarification actuarielle</h3>
-    <p class="q">Un assureur voit sa sinistralité monter sans savoir quels profils en sont responsables. J'ai construit un tableau de bord Power BI pour les identifier, vérifié les résultats en Python, puis transformé le diagnostic en grille tarifaire.</p>
+    <h3 id="t-assurance">Sinistralité automobile et tarification actuarielle</h3>
+    <div class="prob"><h4>Problématique métier</h4><p class="q">Un assureur constate une hausse de sa sinistralité sans savoir quels profils en sont responsables. L'objectif est d'identifier les segments qui coûtent le plus cher, de distinguer les écarts réels de ceux qui tiennent à de petits volumes ou à quelques sinistres exceptionnels, puis de traduire ce diagnostic en une grille de prime pure.</p></div>
     <div class="steps">
-      <div><h4>Données</h4><p>678 007 contrats, 26 383 sinistres, 358 359 années d'exposition (freMTPL2). Nettoyage Power Query, règles métier, 256 sinistres sans contrat exclus.</p></div>
-      <div><h4>Méthode</h4><ul><li>Modèle en étoile et mesures DAX : fréquence, coût moyen, prime pure, indice brut et écrêté</li><li>Sinistres plafonnés à 34 495 € (99,5ᵉ percentile)</li><li>Intervalles de confiance et seuil de crédibilité à 50 sinistres</li><li>GLM de Poisson (fréquence) et Gamma (coût), tarif testé sur 20 % des contrats mis de côté</li></ul></div>
-      <div><h4>Résultat</h4><ul><li>18–25 ans : fréquence de 14,8 % contre 7,4 %, indice écrêté de 225 %</li><li>À Bonus-Malus égal, l'effet de l'âge disparaît : l'enjeu est la souscription des nouveaux conducteurs</li><li>Le tarif couvre les sinistres à 1,6 % près (Gini 0,18) ; avec un prix unique, 8 assurés sur 10 paieraient trop</li></ul></div>
+      <div><h4>Données et périmètre</h4><ul><li>Jeu public freMTPL2 : 678 007 contrats, 358 358,81 années d'exposition</li><li>26 639 sinistres dans le fichier source, dont 256 sans contrat correspondant (920 350 €) exclus : 26 383 sinistres analysés</li><li>Tarification : tirage aléatoire de 80 % des contrats pour l'apprentissage (542 841 contrats, 21 188 sinistres) et 20 % pour le test (135 166 contrats, 5 195 sinistres)</li></ul></div>
+      <div><h4>Démarche et méthodes</h4><ul><li>Power Query : nettoyage et règles métier ; modèle en étoile et mesures DAX (fréquence, coût moyen, prime pure, indices brut et écrêté)</li><li>Écrêtement des sinistres au 99,5ᵉ percentile (34 495 €), coût excédentaire réintégré par un chargement mutualisé</li><li>Intervalles de confiance exacts (loi de Poisson) et seuil de vigilance à 50 sinistres par segment</li><li>GLM de Poisson pour la fréquence (surdispersion corrigée) et GLM Gamma pour le coût, en Python</li></ul></div>
+      <div><h4>Résultats principaux</h4><ul><li>132 sinistres, soit environ 0,5 % du total, représentent environ 33 % du coût</li><li>18–25 ans : fréquence de 14,8 % contre 7,4 % en moyenne ; indice de prime pure écrêté de 225 % (455 % en brut)</li><li>Après prise en compte du Bonus-Malus, l'effet propre de l'âge n'est plus statistiquement significatif dans le modèle de fréquence</li><li>Échantillon test : écart agrégé de 1,6 % entre primes pures prédites et coûts écrêtés et chargés observés ; Gini de 0,185</li></ul></div>
     </div>
     <div class="insights">
       <figure class="insight">
         <a href="assets/img/ins-dashboard.png" target="_blank" rel="noopener"><img src="assets/img/ins-dashboard.png" alt="Tableau de bord Power BI de la sinistralité automobile" loading="lazy"></a>
         <figcaption>
           <p class="read"><b>Comment lire :</b> le tableau de bord Power BI réunit les chiffres clés du portefeuille, l'indice de prime pure par région, âge, puissance et Bonus-Malus, le poids des sinistres graves et une exploration interactive.</p>
-          <p class="take"><b>À retenir</b>Un outil de pilotage pour les équipes tarifaires : en quelques clics, on voit quels profils coûtent le plus cher, et si le résultat repose sur assez de sinistres pour être fiable.</p>
+          <p class="take"><b>À retenir</b>Un outil de pilotage pour les équipes techniques : il montre quels profils coûtent le plus cher et signale quand un résultat repose sur trop peu de sinistres pour être fiable.</p>
         </figcaption>
       </figure>
       <figure class="insight">
         <a href="assets/img/ins-ecretement.png" target="_blank" rel="noopener"><img src="assets/img/ins-ecretement.png" alt="Indice de prime pure brut et écrêté, par âge et par Bonus-Malus" loading="lazy"></a>
         <figcaption>
-          <p class="read"><b>Comment lire :</b> indice de prime pure de chaque groupe (100 % = moyenne du portefeuille). En orange, l'indice brut ; en bleu, l'indice écrêté, où chaque sinistre est plafonné à 34 495 €.</p>
-          <p class="take"><b>À retenir</b>Sans précaution, les jeunes conducteurs semblent 4,5 fois plus coûteux que la moyenne ; une fois les sinistres exceptionnels plafonnés, ils le sont 2,25 fois. Un seul accident de 4,1 M€ faussait l'image : on ne révise jamais un tarif sur un indice brut.</p>
+          <p class="read"><b>Comment lire :</b> indice de prime pure de chaque groupe (100 % = moyenne du portefeuille). En orange, l'indice brut ; en bleu, l'indice écrêté, où chaque sinistre est plafonné à 34 495 €, soit le 99,5ᵉ percentile des montants.</p>
+          <p class="take"><b>À retenir</b>Les 0,5 % de sinistres les plus chers pèsent environ 33 % du coût total. Sans écrêtement, les jeunes conducteurs semblent 4,5 fois plus coûteux que la moyenne ; avec, ils le sont 2,25 fois, l'essentiel de l'écart venant d'un seul sinistre de 4,1 M€. L'écrêtement est un choix méthodologique de ce projet, destiné à limiter l'influence des sinistres exceptionnels sur la comparaison des profils ; le coût au-delà du seuil n'est pas ignoré, il est réintégré par un chargement mutualisé de 37,4 %.</p>
         </figcaption>
       </figure>
       <figure class="insight">
         <a href="assets/img/ins-glm.png" target="_blank" rel="noopener"><img src="assets/img/ins-glm.png" alt="Effet de l'âge sur la fréquence, avant et après prise en compte du Bonus-Malus" loading="lazy"></a>
         <figcaption>
-          <p class="read"><b>Comment lire :</b> nombre d'accidents de chaque tranche d'âge, comparé aux 41–60 ans (1 = même niveau). En orange, l'âge seul ; en bleu, à Bonus-Malus égal. Les traits donnent la marge d'incertitude.</p>
-          <p class="take"><b>À retenir</b>Regardé seul, l'âge double le risque des jeunes. À Bonus-Malus égal, cet effet disparaît presque (1,05) : ce qui compte, c'est l'absence d'historique de conduite. L'enjeu est donc de bien tarifer les nouveaux conducteurs dès la souscription.</p>
+          <p class="read"><b>Comment lire :</b> nombre d'accidents de chaque tranche d'âge comparé aux 41–60 ans (1 = même niveau), estimé par un GLM de Poisson. En orange, l'âge seul ; en bleu, à Bonus-Malus égal. Les traits donnent l'intervalle de confiance à 95 %.</p>
+          <p class="take"><b>À retenir</b>Sans le Bonus-Malus, la fréquence des jeunes est environ deux fois celle des 41–60 ans. Après prise en compte du Bonus-Malus, l'effet propre de l'âge n'est plus statistiquement significatif dans le modèle de fréquence estimé (relativité de 1,05). Ce résultat suggère que l'historique de conduite, approché par le Bonus-Malus, explique une grande partie des différences de fréquence observées entre les tranches d'âge ; il ne signifie pas que l'âge n'a aucun effet sur le risque.</p>
         </figcaption>
       </figure>
       <figure class="insight">
-        <a href="assets/img/ins-tarif.png" target="_blank" rel="noopener"><img src="assets/img/ins-tarif.png" alt="Prime prédite et coût observé sur des contrats jamais vus" loading="lazy"></a>
+        <a href="assets/img/ins-tarif.png" target="_blank" rel="noopener"><img src="assets/img/ins-tarif.png" alt="Prime pure prédite et coût observé sur l'échantillon test" loading="lazy"></a>
         <figcaption>
-          <p class="read"><b>Comment lire :</b> sur 20 % des contrats mis de côté, coût réel des sinistres (en gris) et prime calculée par le tarif (en bleu), par âge et par Bonus-Malus, en euros par année d'assurance.</p>
-          <p class="take"><b>À retenir</b>Les barres sont proches pour presque tous les groupes : chacun paie à peu près ce qu'il coûte, et le tarif couvre l'ensemble des sinistres à 1,6 % près. Seule la classe « malus fort », trop petite (10 sinistres), est surtarifée : elle serait à regrouper avec le malus.</p>
+          <p class="read"><b>Comment lire :</b> sur les 20 % de contrats mis de côté, coût observé des sinistres (en gris) et prime pure prédite par la grille (en bleu), par âge et par Bonus-Malus, en euros par année d'assurance.</p>
+          <p class="take"><b>À retenir</b>Pour la plupart des groupes, la prime pure prédite est proche du coût observé. Sur l'ensemble de l'échantillon test, les primes pures prédites dépassent de 1,6 % les coûts écrêtés et chargés observés : c'est un écart agrégé, qui ne prouve pas une calibration correcte de chaque segment. La classe « malus fort », avec 10 sinistres seulement dans l'échantillon test, est nettement surestimée (environ 2 050 € prédits contre 970 € observés).</p>
         </figcaption>
       </figure>
     </div>
-    <div class="decision"><b>Recommandations</b>Tarifer les nouveaux conducteurs dès la souscription (Bonus-Malus à 100), avec une majoration renforcée pour les jeunes au volant d'un véhicule de puissance moyenne ou élevée ; financer les sinistres graves par un chargement mutualisé de +37 % plutôt que de surtarifer un segment ; ne jamais réviser un tarif sur un indice brut sans vérifier le volume de sinistres.</div>
-    <div class="limits"><b>Limites</b><ul><li>Pas de primes réelles : on compare des coûts, pas une rentabilité ni un loss ratio</li><li>Tarif volontairement limité à trois critères ; la classe malus fort, trop petite, serait à regrouper</li><li>Pas d'information sur la fraude ni de dimension temporelle</li></ul></div>
-    <a class="btn" href="https://github.com/essoreke-analyse/powerbi-insurance-profitability-analysis" target="_blank" rel="noopener" style="justify-self:start">Voir le projet sur GitHub</a>
+    <div class="decision"><b>Apports pour la décision</b>Majorer la prime pure des nouveaux conducteurs (Bonus-Malus à 100) dès la souscription, en tenant compte de l'âge et de la puissance du véhicule, puis laisser le Bonus-Malus ajuster selon la conduite réelle ; traiter les sinistres graves par un chargement mutualisé plutôt que de surtarifer le segment où ils sont tombés ; ne jamais réviser un segment sur un indice brut sans vérifier son volume de sinistres et son intervalle de confiance. Ces éléments portent sur la prime pure : un tarif commercial ajouterait frais de gestion, commissions, taxes et marge.</div>
+    <div class="caveats"><h4>Limites et précautions d'interprétation</h4><ul><li>Il s'agit d'une grille de prime pure, et non d'un tarif commercial : frais de gestion, commissions, taxes et marge ne sont pas intégrés.</li><li>Une couverture agrégée satisfaisante (écart de 1,6 %) ne garantit pas une calibration correcte pour chaque segment. Rapportées aux sinistres bruts, non écrêtés, les primes du test dépassent les coûts de 16,6 % : cet écart dépend des quelques sinistres graves tombés dans chaque échantillon.</li><li>Certains groupes ont de faibles effectifs. Le segment « malus fort » est particulièrement fragile : 54 sinistres au total, et seulement 10 dans l'échantillon test.</li><li>Le seuil d'écrêtement (99,5ᵉ percentile) est un choix de méthode ; un autre seuil modifierait légèrement les indices.</li><li>Sans primes réellement encaissées, l'indice compare des coûts : ce n'est ni une rentabilité ni un loss ratio.</li><li>Les résultats sont issus d'un exercice réalisé sur un jeu de données public : ils ne constituent pas une validation en conditions réelles auprès d'un assureur.</li></ul></div>
+    <div class="tech"><h4>Technologies</h4><div class="chips"><span class="chip">Power BI</span><span class="chip">Power Query</span><span class="chip">DAX</span><span class="chip">Python : pandas, statsmodels, scipy</span><span class="chip">GLM de Poisson et Gamma</span><span class="chip">Git (projet .pbip)</span></div></div>
+    <div class="links" style="margin-top:0"><a class="btn" href="https://github.com/essoreke-analyse/powerbi-insurance-profitability-analysis" target="_blank" rel="noopener">Voir le projet sur GitHub</a></div>
   </div>
 </dialog>
 
