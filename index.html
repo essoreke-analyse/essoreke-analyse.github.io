@@ -387,8 +387,8 @@ footer{padding-block:36px;color:var(--muted);font-size:.85rem;display:flex;justi
   <div class="about">
     <div class="text reveal">
       <p>Je suis Data Analyst, formée à la fois à la statistique économique et à l'actuariat. Ce double regard me sert à poser la bonne question avant de choisir le modèle : quelle décision l'analyse doit-elle éclairer, et quelle erreur coûte le plus cher ?</p>
-      <p>Pendant mon stage de fin d'études chez M-extend, j'ai fiabilisé et amélioré un algorithme de prévision des ventes, automatisé son exécution sous Linux, puis restitué les résultats aux équipes métiers dans une application Streamlit.</p>
-      <p>En parallèle, j'aide bénévolement le Secours Catholique d'Eure-et-Loir à prioriser ses actions grâce à un diagnostic statistique de la pauvreté, construit uniquement à partir de données publiques. Mes projets personnels couvrent la tarification en assurance, la détection de fraude bancaire, la rétention client et le pricing en grande distribution.</p>
+      <p>Pendant mon stage de fin d'études chez M-extend, j'ai fiabilisé et amélioré un algorithme de prévision des ventes, automatisé son exécution sous Linux, puis restitué les résultats aux équipes métiers par des graphiques, des notes de synthèse et des présentations PowerPoint.</p>
+      <p>En parallèle, j'aide bénévolement le Secours Catholique d'Eure-et-Loir à prioriser ses actions grâce à un diagnostic statistique de la pauvreté, construit uniquement à partir de données publiques. Mes projets personnels couvrent la tarification en assurance automobile et dépendance, la détection de fraude bancaire, la rétention client et le pricing en grande distribution.</p>
       <p>Je cherche un poste de <strong>Data Analyst, Data Scientist junior ou chargée d'études statistiques</strong>, de préférence dans l'assurance, le conseil, la distribution ou le secteur public.</p>
     </div>
     <div class="facts reveal">
@@ -422,6 +422,18 @@ footer{padding-block:36px;color:var(--muted);font-size:.85rem;display:flex;justi
         <p class="data-note">Données freMTPL2 publiques — exercice de modélisation actuarielle, prime pure et non tarif commercial.</p>
         <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">GLM Poisson & Gamma</span><span class="tag">Écrêtement</span><span class="tag">Prime pure</span></div>
         <div class="actions"><button class="btn primary" type="button" data-open="d-assurance">Lire l'étude de cas</button><a class="btn" href="https://github.com/essoreke-analyse/powerbi-insurance-profitability-analysis" target="_blank" rel="noopener">Code GitHub</a></div>
+      </div>
+    </article>
+    <article class="card wide reveal" data-cat="bi">
+      <a class="cover" href="#" data-open="d-dependance"><img src="assets/img/dep-corrections.png" alt="Graphique : effet de chaque correction sur la valeur d'une rente dépendance" loading="lazy"></a>
+      <div class="body">
+        <div class="meta"><span class="label">Reprise du mémoire de Master 2</span><span class="label">SAS IML · Python</span></div>
+        <h3>Assurance dépendance : tarifer une rente avec les lois QalyDays</h3>
+        <p>Reprise de mon mémoire de Master 2 sur la perte d'autonomie : relecture critique de la méthode, six problèmes identifiés et corrigés un par un, puis modèle multi-états mensuel en SAS IML qui calcule la prime pure d'une rente dépendance viagère, avec contrôles et sensibilités.</p>
+        <div class="metrics"><div class="metric"><b>526 €</b><span>de prime pure annuelle à 60 ans pour une femme (393 € pour un homme), pour une rente de 1 000 € par mois</span></div><div class="metric"><b>+31 %</b><span>de prime si la mortalité en dépendance baisse de 20 % : l'hypothèse qui pèse le plus</span></div></div>
+        <p class="data-note">Lois QalyDays (Guibert, Planchet et Schwarzinger, 2018) issues des données d'hospitalisation ; prime pure, hors frais et marge.</p>
+        <div class="tags"><span class="tag">SAS IML</span><span class="tag">Modèle multi-états</span><span class="tag">Chaînes de Markov</span><span class="tag">Prime pure</span><span class="tag">Sensibilités</span><span class="tag">ODS PDF</span></div>
+        <div class="actions"><button class="btn primary" type="button" data-open="d-dependance">Lire l'étude de cas</button><a class="btn" href="https://github.com/essoreke-analyse/dependance-qalydays" target="_blank" rel="noopener">Code GitHub</a></div>
       </div>
     </article>
     <article class="card wide reveal" data-cat="retail ml">
@@ -545,9 +557,9 @@ footer{padding-block:36px;color:var(--muted);font-size:.85rem;display:flex;justi
       <div class="body">
         <div class="meta"><span class="label">M-extend · 2026</span><span class="label">Python · SQL</span></div>
         <h3>Fiabilisation et optimisation d'un algorithme de prévision des ventes</h3>
-        <p>Recueil des besoins métier, débogage et contrôles de cohérence, qualité des données, nouveaux facteurs explicatifs, comparaison de modèles, exécution automatisée sous Linux, restitution dans Streamlit et documentation technique.</p>
+        <p>Recueil des besoins métier, débogage et contrôles de cohérence, qualité des données, sélection des variables pertinentes, conception, développement et comparaison de modèles, exécution automatisée sous Linux, restitution aux équipes métiers et documentation technique.</p>
         <div class="metric"><b>18 mois</b><span>d'horizon de prévision, avec des exécutions mensuelles et trimestrielles automatisées qui alimentent la base de données</span></div>
-        <div class="tags"><span class="tag">Séries temporelles</span><span class="tag">Machine learning</span><span class="tag">Feature engineering</span><span class="tag">Linux · crontab</span><span class="tag">Streamlit</span></div>
+        <div class="tags"><span class="tag">Séries temporelles</span><span class="tag">Machine learning</span><span class="tag">Feature engineering</span><span class="tag">Linux · crontab</span><span class="tag">Sélection de variables</span></div>
         <div class="actions"><button class="btn primary" type="button" data-open="d-mextend">Voir le détail</button></div>
       </div>
     </article>
@@ -572,7 +584,7 @@ footer{padding-block:36px;color:var(--muted);font-size:.85rem;display:flex;justi
     <div class="skill reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 20h18M6 16l4-5 3 3 5-7"/></svg></div><h3>Modélisation</h3><ul>
       <li>Séries temporelles, prévision<small>stage M-extend</small></li><li>Régression, classification<small>churn</small></li><li>GLM de Poisson et Gamma<small>tarification assurance</small></li><li>Détection de fraude, seuil selon les coûts<small>score bancaire</small></li><li>Explicabilité et suivi de modèle<small>SHAP, PSI</small></li><li>Élasticités-prix, uplift<small>promotions</small></li><li>Feature engineering<small>stage, churn</small></li><li>Validation croisée, calibration<small>churn</small></li><li>Scoring, indicateurs composites<small>Secours Catholique</small></li><li>Économétrie, SIG<small>Master Lyon 2</small></li></ul></div>
     <div class="skill reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></div><h3>BI et restitution</h3><ul>
-      <li>Power BI, DAX, Power Query<small>assurance</small></li><li>Streamlit, Plotly, Matplotlib<small>stage, application promo</small></li><li>Qlik, Excel avancé<small>tableaux de bord</small></li><li>Rapports Quarto, Jupyter<small>diagnostic, churn</small></li><li>Vulgarisation<small>équipes métiers, bénévoles</small></li></ul></div>
+      <li>Power BI, DAX, Power Query<small>assurance</small></li><li>Streamlit, Plotly, Matplotlib<small>application promo, graphiques</small></li><li>Qlik, Excel avancé<small>tableaux de bord</small></li><li>Rapports Quarto, Jupyter<small>diagnostic, churn</small></li><li>Vulgarisation<small>équipes métiers, bénévoles</small></li></ul></div>
     <div class="skill reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></div><h3>Domaines</h3><ul>
       <li>Assurance, actuariat<small>prime pure, dépendance, vie et non-vie</small></li><li>Statistique publique<small>INSEE, CAF, RPLS</small></li><li>Marketing client<small>rétention, ciblage</small></li><li>Banque, paiements<small>fraude à la carte</small></li><li>Grande distribution<small>prix, promotions, prévision</small></li><li>Industrialisation<small>Linux, crontab, Git, GitHub Actions</small></li><li>IA générative<small>assistant LLM évalué sur 20 questions</small></li></ul></div>
   </div>
@@ -595,12 +607,12 @@ footer{padding-block:36px;color:var(--muted);font-size:.85rem;display:flex;justi
         <li><strong>Maintenance corrective et fiabilisation de l'algorithme :</strong> analyse et débogage des scripts Python existants, correction des anomalies de traitement et des incohérences d'agrégation, contrôles pour sécuriser les traitements et garantir la cohérence des données.</li>
         <li><strong>Gestion et qualité des données :</strong> collecte, nettoyage, harmonisation et structuration de données multi-sources sous Python et SQL ; contrôle de la complétude et de la cohérence des données d'entraînement des modèles.</li>
         <li><strong>Analyse statistique et optimisation :</strong> analyses exploratoires, identification des facteurs explicatifs internes et externes les plus pertinents, création de variables et d'indicateurs métiers pour améliorer la prévision des ventes à 18 mois.</li>
-        <li><strong>Modélisation statistique et machine learning :</strong> conception, comparaison et évaluation de modèles de séries temporelles et de machine learning (Holt-Winters, ETS, ARIMA, SARIMAX, Ridge, Random Forest, XGBoost, LightGBM, LSTM).</li>
+        <li><strong>Modélisation statistique et machine learning :</strong> conception, développement et comparaison de modèles de séries temporelles et de machine learning (Holt-Winters, ETS, ARIMA, SARIMAX, Ridge, Random Forest, XGBoost, LightGBM) ; modèles de deep learning (LSTM) testés puis écartés, car moins performants.</li>
         <li><strong>Industrialisation et automatisation :</strong> exécutions mensuelles et trimestrielles automatisées sous Linux (Python, crontab), logs de suivi et alimentation automatique de la base de données avec les prévisions générées.</li>
-        <li><strong>Visualisation et restitution :</strong> interface Streamlit de suivi des tendances et restitution des analyses aux équipes décisionnelles, avec des recommandations opérationnelles.</li>
+        <li><strong>Visualisation et restitution :</strong> graphiques, notes de synthèse et présentations PowerPoint réalisés au fil du stage pour restituer les analyses aux équipes décisionnelles, avec des recommandations opérationnelles.</li>
         <li><strong>Documentation technique et transmission :</strong> rédaction d'une documentation technique expliquant le fonctionnement de l'algorithme, présentée aux équipes techniques en fin de stage pour assurer la reprise et la maintenance.</li>
       </ul>
-      <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Linux · crontab</span><span class="tag">Séries temporelles</span><span class="tag">Machine learning</span><span class="tag">Streamlit</span><span class="tag">Matplotlib</span><span class="tag">Qlik</span><span class="tag">Git</span><span class="tag">Excel</span></div>
+      <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Linux · crontab</span><span class="tag">Séries temporelles</span><span class="tag">Machine learning</span><span class="tag">Matplotlib</span><span class="tag">PowerPoint</span><span class="tag">Qlik</span><span class="tag">Git</span><span class="tag">Excel</span></div>
     </div>
   </div>
   <h3 class="sub">Formation</h3>
@@ -891,6 +903,46 @@ footer{padding-block:36px;color:var(--muted);font-size:.85rem;display:flex;justi
   </div>
 </dialog>
 
+<dialog id="d-dependance" aria-labelledby="t-dependance">
+  <div class="dlg-head"><span class="label">Étude de cas · Assurance dépendance</span><button class="icon-btn" type="button" data-close aria-label="Fermer">✕</button></div>
+  <div class="dlg-body">
+    <h3 id="t-dependance">Assurance dépendance : tarifer une rente avec les lois QalyDays</h3>
+    <div class="prob"><h4>Problématique métier</h4><p class="q">Combien un assureur doit-il demander chaque année à une personne autonome pour lui garantir une rente de 1 000 € par mois, à vie, si elle devient dépendante ? Mon mémoire de Master 2 (2024) traitait ce sujet. Je l'ai repris pour vérifier chaque étape, corriger la méthode et aller jusqu'au tarif.</p></div>
+    <div class="steps">
+      <div><h4>Données et périmètre</h4><ul><li>Lois QalyDays construites à partir des bases nationales d'hospitalisation (PMSI)</li><li>Incidence de la dépendance par âge, sexe et cause (démence, dépendance physique)</li><li>Mortalité des autonomes par âge et par année (table prospective 2008-2060)</li><li>Mortalité des dépendants selon l'âge d'entrée et l'ancienneté, au mois près</li></ul></div>
+      <div><h4>Démarche et méthodes</h4><ul><li>Reproduction des résultats du mémoire au centime près, pour comprendre l'ancienne méthode avant de la corriger</li><li>Six problèmes identifiés, dont un double comptage des entrées en dépendance et des taux mensuels utilisés comme annuels</li><li>Modèle multi-états à pas mensuel en SAS IML : autonome, démence, dépendance physique, décès, avec des probabilités qui évoluent avec l'âge</li><li>Rente viagère, franchise de 3 mois, délai de carence d'un an, prime annuelle payée tant que l'assuré est autonome</li><li>Contrôles (espérance de vie, comparaison à la littérature) et 13 scénarios de sensibilité ; calculs vérifiés par une transcription indépendante en Python</li></ul></div>
+      <div><h4>Résultats principaux</h4><ul><li>Prime pure annuelle à 60 ans : 526 € pour une femme, 393 € pour un homme (taux technique 1 %)</li><li>Probabilité d'entrer un jour en dépendance par démence après 60 ans : 46 % pour une femme et 31 % pour un homme, cohérente avec la littérature (42,6 % et 33,3 %)</li><li>Pour une femme de 80 ans, l'ancienne méthode donnait un coût trois fois trop élevé (30 881 € contre 10 224 €) ; à 65 ans, elle le sous-estimait fortement</li></ul></div>
+    </div>
+    <div class="insights">
+      <figure class="insight">
+        <a href="assets/img/dep-corrections.png" target="_blank" rel="noopener"><img src="assets/img/dep-corrections.png" alt="Valeur de la rente après chaque correction, à 65 et 80 ans" loading="lazy"></a>
+        <figcaption>
+          <p class="read"><b>Comment lire :</b> valeur actuelle d'une rente de 12 000 € par an en cas de dépendance, pour une personne autonome à 65 ou 80 ans. Chaque ligne ajoute une correction à la précédente, de la méthode du mémoire (ligne 0) au modèle final (ligne 5).</p>
+          <p class="take"><b>À retenir</b>Les erreurs jouaient dans des sens opposés : les trois premières gonflaient le coût, les deux suivantes le réduisaient. Les résultats du mémoire semblaient donc plausibles alors qu'ils ne l'étaient pas. Mesurer l'effet de chaque correction séparément permet de le montrer.</p>
+        </figcaption>
+      </figure>
+      <figure class="insight">
+        <a href="assets/img/dep-primes.png" target="_blank" rel="noopener"><img src="assets/img/dep-primes.png" alt="Prime pure annuelle selon l'âge de souscription, femmes et hommes" loading="lazy"></a>
+        <figcaption>
+          <p class="read"><b>Comment lire :</b> prime pure annuelle à payer, selon l'âge à la souscription, pour une rente de 1 000 € par mois versée à vie en cas de dépendance.</p>
+          <p class="take"><b>À retenir</b>La prime passe de 385 € à 50 ans à 940 € à 80 ans pour une femme. Elle est plus élevée pour les femmes, qui vivent plus longtemps et sont plus souvent touchées par la démence.</p>
+        </figcaption>
+      </figure>
+      <figure class="insight">
+        <a href="assets/img/dep-sensibilites.png" target="_blank" rel="noopener"><img src="assets/img/dep-sensibilites.png" alt="Sensibilité de la prime à 60 ans à chaque hypothèse" loading="lazy"></a>
+        <figcaption>
+          <p class="read"><b>Comment lire :</b> variation de la prime annuelle à 60 ans quand on modifie une seule hypothèse, par rapport au scénario central.</p>
+          <p class="take"><b>À retenir</b>La durée passée en dépendance compte plus que le risque d'y entrer : baisser de 20 % la mortalité des dépendants augmente la prime de 27 à 31 %, contre 18 % pour une hausse de 20 % de l'incidence. C'est l'hypothèse à suivre en priorité.</p>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="decision"><b>Apports pour la décision</b>Surveiller en priorité la durée de maintien en dépendance, qui pèse davantage sur le tarif que l'incidence ; prévoir une marge de prudence sur cette hypothèse, car l'allongement de la vie en dépendance renchérit directement le produit ; utiliser franchise et carence comme leviers de prix modérés (au plus 8 % de la prime).</div>
+    <div class="caveats"><h4>Limites et précautions d'interprétation</h4><ul><li>Prime pure : frais, marge et revalorisation de la rente ne sont pas intégrés.</li><li>Une seule cause de dépendance par personne : le passage de la démence à une dépendance physique n'est pas modélisé, faute de loi dans les données.</li><li>Aucune sélection médicale à la souscription ni antisélection : un assureur ajusterait les lois à son portefeuille.</li><li>Pour les âges extrêmes, les lois disponibles sont prolongées (âge d'entrée de 60 ans au minimum, incidence de 100 ans au-delà, mortalité de 2060 après 2060).</li></ul></div>
+    <div class="tech"><h4>Technologies</h4><div class="chips"><span class="chip">SAS IML</span><span class="chip">SAS : DATA step, PROC SQL, SGPLOT, ODS PDF</span><span class="chip">SAS OnDemand for Academics</span><span class="chip">Python : pandas, numpy (contrôle)</span></div></div>
+    <div class="links" style="margin-top:0"><a class="btn" href="https://github.com/essoreke-analyse/dependance-qalydays" target="_blank" rel="noopener">Voir le projet sur GitHub</a></div>
+  </div>
+</dialog>
+
 <dialog id="d-mextend" aria-labelledby="t-mextend">
   <div class="dlg-head"><span class="label">Stage de fin d'études · M-extend</span><button class="icon-btn" type="button" data-close aria-label="Fermer">✕</button></div>
   <div class="dlg-body">
@@ -901,16 +953,16 @@ footer{padding-block:36px;color:var(--muted);font-size:.85rem;display:flex;justi
       <div><h4>Maintenance et fiabilisation</h4><p>Débogage des scripts Python existants, correction des anomalies de traitement et des incohérences d'agrégation, contrôles pour garantir la cohérence des données.</p></div>
       <div><h4>Gestion et qualité des données</h4><p>Collecte, nettoyage, harmonisation et structuration de données multi-sources sous Python et SQL ; contrôle de complétude et de cohérence des données d'entraînement.</p></div>
       <div><h4>Analyse statistique</h4><p>Analyses exploratoires, sélection des facteurs explicatifs internes et externes les plus pertinents, création de variables et d'indicateurs métiers.</p></div>
-      <div><h4>Modélisation</h4><p>Conception, comparaison et évaluation de modèles de séries temporelles et de machine learning (voir ci-dessous).</p></div>
+      <div><h4>Modélisation</h4><p>Conception, développement et comparaison de modèles de séries temporelles et de machine learning (voir ci-dessous).</p></div>
       <div><h4>Industrialisation</h4><p>Exécutions mensuelles et trimestrielles automatisées sous Linux (Python, crontab), logs de suivi, alimentation automatique de la base de données avec les prévisions.</p></div>
-      <div><h4>Restitution</h4><p>Interface Streamlit de suivi des tendances, présentation aux équipes décisionnelles avec des recommandations opérationnelles.</p></div>
+      <div><h4>Restitution</h4><p>Graphiques, notes de synthèse et présentations PowerPoint au fil du stage, avec des recommandations opérationnelles pour les équipes décisionnelles.</p></div>
       <div><h4>Documentation et transmission</h4><p>Documentation technique du fonctionnement de l'algorithme, présentée aux équipes techniques en fin de stage pour en assurer la reprise.</p></div>
     </div>
     <div class="models">
       <h4>Modèles comparés</h4>
       <div class="mgrid">
         <div><div class="k">Séries temporelles</div><div class="chips"><span class="chip">Seasonal naive <em>référence</em></span><span class="chip">Moyenne mobile</span><span class="chip">Holt-Winters</span><span class="chip">ETS</span><span class="chip">ARIMA</span><span class="chip">SARIMA</span><span class="chip">SARIMAX <em>variables exogènes</em></span><span class="chip">Croston <em>demande intermittente</em></span></div></div>
-        <div><div class="k">Machine learning</div><div class="chips"><span class="chip">Ridge</span><span class="chip">Lasso</span><span class="chip">Random Forest</span><span class="chip">SVR</span><span class="chip">XGBoost</span><span class="chip">LightGBM</span><span class="chip">LSTM</span></div></div>
+        <div><div class="k">Machine learning</div><div class="chips"><span class="chip">Ridge</span><span class="chip">Lasso</span><span class="chip">Random Forest</span><span class="chip">SVR</span><span class="chip">XGBoost</span><span class="chip">LightGBM</span><span class="chip">LSTM <em>testé, non retenu</em></span></div></div>
       </div>
       <p class="note">Chaque modèle est comparé à une prévision naïve saisonnière : un modèle n'est retenu que s'il fait mieux que cette référence simple.</p>
     </div>
