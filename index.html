@@ -389,7 +389,7 @@ footer{padding-block:36px;color:var(--muted);font-size:.85rem;display:flex;justi
     <div class="text reveal">
       <p>Je suis Data Analyst, formée à la fois à la statistique économique et à l'actuariat. Ce double regard me sert à poser la bonne question avant de choisir le modèle : quelle décision l'analyse doit-elle éclairer, et quelle erreur coûte le plus cher ?</p>
       <p>Pendant mon stage de fin d'études chez M-extend, j'ai fiabilisé et amélioré l'algorithme de prévision à 18 mois des ventes de chargeurs frontaux agricoles, pour aider les équipes commerciales à anticiper la demande ; j'ai aussi automatisé son exécution sous Linux, puis restitué les résultats aux équipes métiers par des graphiques, des notes de synthèse et des présentations PowerPoint.</p>
-      <p>En parallèle, j'aide bénévolement le Secours Catholique d'Eure-et-Loir à prioriser ses actions grâce à un diagnostic statistique de la pauvreté, construit uniquement à partir de données publiques. Mes projets personnels couvrent la tarification en assurance automobile et dépendance, la détection de fraude bancaire, la rétention client et le pricing en grande distribution.</p>
+      <p>En parallèle, j'aide bénévolement le Secours Catholique d'Eure-et-Loir à prioriser ses actions grâce à un diagnostic statistique de la pauvreté, construit uniquement à partir de données publiques. Mes projets personnels couvrent des chaînes de données complètes (SQL, dbt, Power BI) sur l'e-commerce et la mortalité routière, la tarification en assurance automobile et dépendance, la détection de fraude bancaire, la rétention client et le pricing en grande distribution.</p>
       <p>Je cherche un poste de <strong>Data Analyst, Data Scientist junior ou chargée d'études statistiques</strong>, de préférence dans l'assurance, le conseil, la distribution ou le secteur public.</p>
     </div>
     <div class="facts reveal">
@@ -435,6 +435,30 @@ footer{padding-block:36px;color:var(--muted);font-size:.85rem;display:flex;justi
         <p class="data-note">Lois QalyDays (Guibert, Planchet et Schwarzinger, 2018) issues des données d'hospitalisation ; prime pure, hors frais et marge.</p>
         <div class="tags"><span class="tag">SAS IML</span><span class="tag">Modèle multi-états</span><span class="tag">Chaînes de Markov</span><span class="tag">Prime pure</span><span class="tag">Sensibilités</span><span class="tag">ODS PDF</span></div>
         <div class="actions"><button class="btn primary" type="button" data-open="d-dependance">Lire l'étude de cas</button><a class="btn" href="https://github.com/essoreke-analyse/dependance-qalydays" target="_blank" rel="noopener">Code GitHub</a></div>
+      </div>
+    </article>
+    <article class="card reveal" data-cat="bi retail">
+      <a class="cover" href="#" data-open="d-olist"><img src="assets/img/olist-livraison.png" alt="Tableau de bord Power BI : effet des retards de livraison sur la note des clients" loading="lazy"></a>
+      <div class="body">
+        <div class="meta"><span class="label">Projet personnel</span><span class="label">SQL · dbt · Power BI · Python</span></div>
+        <h3>E-commerce : où se perdent les ventes, et pourquoi les clients ne reviennent pas</h3>
+        <p>Chaîne complète sur 98 207 commandes Olist : chargement contrôlé dans PostgreSQL, nettoyage et 38 tests avec dbt, tableau de bord Power BI en six pages et prévision des ventes à 14 jours.</p>
+        <div class="metric"><b>4,3 → 2,3</b><span>note moyenne des clients quand la commande arrive après la date promise (6,8 % des commandes)</span></div>
+        <p class="data-note">Données réelles anonymisées (Kaggle, 2016-2018) ; pas de coût d'achat, donc pas de marge.</p>
+        <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">dbt</span><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">RFM</span><span class="tag">Prévision</span></div>
+        <div class="actions"><button class="btn primary" type="button" data-open="d-olist">Lire l'étude de cas</button><a class="btn" href="https://github.com/essoreke-analyse/ventes-olist" target="_blank" rel="noopener">Code GitHub</a></div>
+      </div>
+    </article>
+    <article class="card reveal" data-cat="stat bi ml">
+      <a class="cover" href="#" data-open="d-route"><img src="assets/img/route-vue.png" alt="Tableau de bord Power BI : vue d'ensemble de la mortalité routière d'un département" loading="lazy"></a>
+      <div class="body">
+        <div class="meta"><span class="label">Projet personnel</span><span class="label">BigQuery · dbt · Python · Power BI</span></div>
+        <h3>Accidents de la route : qu'est‑ce qui rend un accident mortel ?</h3>
+        <p>Données officielles ONISR 2021-2025 chargées dans BigQuery et transformées avec dbt, régression logistique sur 618 983 usagers et tableau de bord Power BI pour un conseil départemental.</p>
+        <div class="metric"><b>× 5,6</b><span>la cote d'être tué pour un piéton par rapport à un occupant de voiture, à autres facteurs égaux</span></div>
+        <p class="data-note">Données d'accidents uniquement : on mesure la gravité d'un accident, pas le risque d'en avoir un. Associations, pas causes.</p>
+        <div class="tags"><span class="tag">BigQuery</span><span class="tag">dbt</span><span class="tag">Régression logistique</span><span class="tag">Power BI</span><span class="tag">Open data</span></div>
+        <div class="actions"><button class="btn primary" type="button" data-open="d-route">Lire l'étude de cas</button><a class="btn" href="https://github.com/essoreke-analyse/accidents-routiers" target="_blank" rel="noopener">Code GitHub</a></div>
       </div>
     </article>
     <article class="card wide reveal" data-cat="retail ml">
@@ -901,6 +925,72 @@ footer{padding-block:36px;color:var(--muted);font-size:.85rem;display:flex;justi
     <div class="caveats"><h4>Limites et précautions d'interprétation</h4><ul><li>Il s'agit d'une grille de prime pure, et non d'un tarif commercial : frais de gestion, commissions, taxes et marge ne sont pas intégrés.</li><li>Une couverture agrégée satisfaisante (écart de 1,6 %) ne garantit pas une calibration correcte pour chaque segment. Rapportées aux sinistres bruts, non écrêtés, les primes du test dépassent les coûts de 16,6 % : cet écart dépend des quelques sinistres graves tombés dans chaque échantillon.</li><li>Certains groupes ont de faibles effectifs. Le segment « malus fort » est particulièrement fragile : 54 sinistres au total, et seulement 10 dans l'échantillon test.</li><li>Le seuil d'écrêtement (99,5ᵉ percentile) est un choix de méthode ; un autre seuil modifierait légèrement les indices.</li><li>Sans primes réellement encaissées, l'indice compare des coûts : ce n'est ni une rentabilité ni un loss ratio.</li><li>Les résultats sont issus d'un exercice réalisé sur un jeu de données public : ils ne constituent pas une validation en conditions réelles auprès d'un assureur.</li></ul></div>
     <div class="tech"><h4>Technologies</h4><div class="chips"><span class="chip">Power BI</span><span class="chip">Power Query</span><span class="chip">DAX</span><span class="chip">Python : pandas, statsmodels, scipy</span><span class="chip">GLM de Poisson et Gamma</span><span class="chip">Git (projet .pbip)</span></div></div>
     <div class="links" style="margin-top:0"><a class="btn" href="https://github.com/essoreke-analyse/powerbi-insurance-profitability-analysis" target="_blank" rel="noopener">Voir le projet sur GitHub</a></div>
+  </div>
+</dialog>
+
+<dialog id="d-olist" aria-labelledby="t-olist">
+  <div class="dlg-head"><span class="label">Étude de cas · E-commerce</span><button class="icon-btn" type="button" data-close aria-label="Fermer">✕</button></div>
+  <div class="dlg-body">
+    <h3 id="t-olist">E-commerce : où se perdent les ventes, et pourquoi les clients ne reviennent pas</h3>
+    <div class="prob"><h4>Problématique métier</h4><p class="q">Où une place de marché en ligne perd-elle du chiffre d'affaires, et pourquoi ses clients ne reviennent-ils pas ? Et quelles ventes attendre dans les deux semaines qui viennent ?</p></div>
+    <div class="steps">
+      <div><h4>Données et périmètre</h4><ul><li>Jeu de données public Olist (Kaggle) : environ 100 000 commandes réelles et anonymisées, de 2016 à 2018, en 9 fichiers reliés</li><li>98 207 commandes analysées, 13,5 millions de R$ de ventes</li><li>Limites : pas de coût d'achat (donc pas de marge) et un historique court</li></ul></div>
+      <div><h4>Démarche et méthodes</h4><ul><li>Ingestion contrôlée dans PostgreSQL (colonnes, encodage, doublons, nombre de lignes)</li><li>Nettoyage et modélisation avec dbt, 38 tests à chaque exécution, journal de qualité qui consigne chaque problème et chaque décision</li><li>Tableau de bord Power BI en six pages, avec des titres qui posent un constat et se recalculent selon les filtres</li><li>Huit modèles de prévision comparés en validation croisée temporelle : réglage sur 4 fenêtres, score annoncé sur 4 autres jamais utilisées pour choisir</li><li>Journal d'exécution de chaque traitement et table d'audit dans la base</li></ul></div>
+      <div><h4>Résultats principaux</h4><ul><li>6,8 % des commandes arrivent en retard, et la note moyenne tombe alors de 4,3 à 2,3 sur 5 (62 % d'avis négatifs, contre 9 %)</li><li>97 % des clients n'achètent qu'une fois ; après une première livraison en retard, 2,5 % reviennent, contre 3,1 % à l'heure</li><li>Les ventes perdues pèsent 2 % du chiffre d'affaires, mais pour 62 % des commandes perdues, aucun article n'est enregistré</li><li>Prévision retenue (LightGBM) : environ 23 % d'erreur par semaine sur des semaines jamais vues</li></ul></div>
+    </div>
+    <div class="insights">
+      <figure class="insight">
+        <a href="assets/img/olist-livraison.png" target="_blank" rel="noopener"><img src="assets/img/olist-livraison.png" alt="Page Livraison et avis du tableau de bord" loading="lazy"></a>
+        <figcaption>
+          <p class="read"><b>Comment lire :</b> page « Livraison et avis » du tableau de bord : part des commandes en retard, délais de livraison et note moyenne selon que la commande arrive à l'heure ou non.</p>
+          <p class="take"><b>À retenir</b>Le retard de livraison est le premier levier de satisfaction : il fait passer la note de 4,3 à 2,3. Avec 97 % de clients qui n'achètent qu'une fois, fiabiliser la date promise compte davantage qu'une campagne d'acquisition.</p>
+        </figcaption>
+      </figure>
+      <figure class="insight">
+        <a href="assets/img/olist-prevision.png" target="_blank" rel="noopener"><img src="assets/img/olist-prevision.png" alt="Page Prévision du tableau de bord" loading="lazy"></a>
+        <figcaption>
+          <p class="read"><b>Comment lire :</b> ventes réelles et prévues jour par jour, avec une fourchette à 80 %, et comparaison des modèles sur les semaines de test.</p>
+          <p class="take"><b>À retenir</b>La prévision suit la tendance et le rythme de la semaine, pas les pics. Une simple moyenne mobile fait presque aussi bien : sans données de promotions ni de trafic, un modèle plus complexe n'apporte presque rien. C'est la première donnée à ajouter en entreprise.</p>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="decision"><b>Apports pour la décision</b><ul><li><strong>Livraison :</strong> fixer des dates promises réalistes et suivre le taux de retard comme indicateur de satisfaction.</li><li><strong>Fidélisation :</strong> traiter la première commande comme le moment décisif, puisque presque aucun client ne revient.</li><li><strong>Qualité des données :</strong> enregistrer les articles des commandes perdues, sans quoi on ne sait pas ce qui manque au catalogue.</li></ul></div>
+    <div class="caveats"><h4>Limites et précautions d'interprétation</h4><ul><li>Les données s'arrêtent net fin août 2018 : la fin de l'extraction faisait croire à une chute des ventes. L'analyse s'arrête au 21 août 2018, dernier jour complet.</li><li>La fourchette de prévision à 80 % est trop étroite : sur le test, elle ne contient que 64 % des jours réels.</li><li>Le choix du modèle reste fragile : selon l'indicateur prévu, le meilleur modèle change entre la sélection et le test.</li></ul></div>
+    <div class="tech"><h4>Technologies</h4><div class="chips"><span class="chip">PostgreSQL</span><span class="chip">dbt</span><span class="chip">Power BI : DAX, Power Query</span><span class="chip">Python : pandas, LightGBM, Prophet</span><span class="chip">Excel</span></div></div>
+    <div class="links" style="margin-top:0"><a class="btn" href="https://github.com/essoreke-analyse/ventes-olist" target="_blank" rel="noopener">Voir le projet sur GitHub</a></div>
+  </div>
+</dialog>
+
+<dialog id="d-route" aria-labelledby="t-route">
+  <div class="dlg-head"><span class="label">Étude de cas · Sécurité routière</span><button class="icon-btn" type="button" data-close aria-label="Fermer">✕</button></div>
+  <div class="dlg-body">
+    <h3 id="t-route">Accidents de la route : qu'est‑ce qui rend un accident mortel ?</h3>
+    <div class="prob"><h4>Problématique métier</h4><p class="q">Quand un accident survient, qu'est-ce qui le rend mortel : le lieu, les conditions, les usagers impliqués ? Et où un conseil départemental doit-il agir en priorité sur ses routes ?</p></div>
+    <div class="steps">
+      <div><h4>Données et périmètre</h4><ul><li>Fichiers annuels des accidents corporels publiés par l'ONISR sur data.gouv.fr, 2021 à 2025</li><li>4 fichiers par année : caractéristiques, lieux, véhicules et usagers</li><li>618 983 usagers impliqués, dont 17 094 tués</li></ul></div>
+      <div><h4>Démarche et méthodes</h4><ul><li>Ingestion automatique par l'API de data.gouv.fr, contrôles de qualité qui bloquent le chargement en cas d'erreur, chargement dans BigQuery</li><li>Transformation avec dbt en trois couches, codes traduits en libellés, tests de cohérence entre couches (aucune ligne perdue ni dupliquée)</li><li>Valeurs manquantes traitées variable par variable, car leur codage change selon la variable</li><li>Régression logistique sur le fait d'être tué, apprise sur 2021-2024 et testée sur 2025</li><li>Tableau de bord Power BI en six pages pour la direction des routes d'un conseil départemental</li></ul></div>
+      <div><h4>Résultats principaux</h4><ul><li>À autres facteurs égaux, la cote d'être tué est multipliée par environ 5,6 pour un piéton, 4,5 pour un cycliste et 3,1 pour un deux-roues motorisé, par rapport à un occupant de voiture</li><li>Elle est multipliée par environ 5,3 à partir de 75 ans, 6,1 en cas de choc contre un arbre et 2 la nuit sans éclairage</li><li>Sur 2025, jamais vue pendant l'apprentissage, le modèle obtient une AUC de 0,84</li></ul></div>
+    </div>
+    <div class="insights">
+      <figure class="insight">
+        <a href="assets/img/route-vue.png" target="_blank" rel="noopener"><img src="assets/img/route-vue.png" alt="Page Vue d'ensemble du tableau de bord, département du Nord" loading="lazy"></a>
+        <figcaption>
+          <p class="read"><b>Comment lire :</b> page « Vue d'ensemble » pour le département choisi (ici le Nord) : tués de l'année et de la période, tués par million d'habitants et évolution comparée à la France.</p>
+          <p class="take"><b>À retenir</b>Les titres sont des constats calculés qui changent avec le département choisi, et un avertissement s'affiche quand la sélection compte moins de 20 tués, car les pourcentages deviennent fragiles.</p>
+        </figcaption>
+      </figure>
+      <figure class="insight">
+        <a href="assets/img/route-comparaison.png" target="_blank" rel="noopener"><img src="assets/img/route-comparaison.png" alt="Page Comparaison : carte des départements selon l'indice tués observés sur tués attendus" loading="lazy"></a>
+        <figcaption>
+          <p class="read"><b>Comment lire :</b> chaque département est coloré selon le rapport entre ses tués observés et les tués attendus d'après le modèle, compte tenu du profil de ses accidents.</p>
+          <p class="take"><b>À retenir</b>Comparer les tués observés aux tués attendus évite de juger un département sur sa seule taille. La carte est dessinée en DAX, sans service de cartographie externe.</p>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="decision"><b>Apports pour la décision</b><ul><li><strong>Où agir :</strong> la page dédiée liste les 15 routes et les 10 communes qui comptent le plus de tués dans le département.</li><li><strong>Qui protéger :</strong> piétons, cyclistes, deux-roues motorisés et personnes âgées, dont la cote d'être tué est la plus élevée en cas d'accident.</li><li><strong>Quoi aménager :</strong> obstacles en bord de route, routes rapides et éclairage, associés aux accidents les plus graves.</li></ul></div>
+    <div class="caveats"><h4>Limites et précautions d'interprétation</h4><ul><li>Les données ne contiennent que des accidents : on mesure la gravité d'un accident, pas le risque d'en avoir un.</li><li>Les résultats décrivent des associations, pas des causes.</li><li>Les petits effectifs rendent les pourcentages fragiles à l'échelle d'un département.</li></ul></div>
+    <div class="tech"><h4>Technologies</h4><div class="chips"><span class="chip">Google BigQuery</span><span class="chip">dbt</span><span class="chip">Python : pandas, statsmodels</span><span class="chip">Power BI : DAX, Power Query</span><span class="chip">API data.gouv.fr</span><span class="chip">pytest</span></div></div>
+    <div class="links" style="margin-top:0"><a class="btn" href="https://github.com/essoreke-analyse/accidents-routiers" target="_blank" rel="noopener">Voir le projet sur GitHub</a></div>
   </div>
 </dialog>
 
